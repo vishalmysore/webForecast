@@ -1,15 +1,15 @@
 {
-"generated": "2026-12-04",
+"generated": "2026-12-05",
 "method": "Google News RSS headlines over 14d, VADER compound sentiment, score=clamp(50+5*tone,0,100)",
 "source": "Google News RSS + VADER (no API key)",
 "note": "Media-sentiment index: how positive/negative recent public coverage of the team is. Not a measure of anyone's emotional state.",
 "timespan": "14d",
 "teams": {
 "Algeria": {
-"score": 53,
-"tone": 0.6,
+"score": 55,
+"tone": 1.05,
 "volume": 3,
-"label": "neutral",
+"label": "positive",
 "headlines": [
 {
 "title": "Venezuela 2-0 Algeria (Dec 1, 2026) Final Score",
@@ -24,23 +24,42 @@
 "date": "Tue, 01 Dec 2026 15:22:00 GMT"
 },
 {
-"title": "Algeria reach U17 World Cup knockout stage as Tanzania and Cameroon exit",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jS2JZM0UxNFVHbjE2X1M4QTFKRVF2dWNnazlHYnRsNXRtTW1KeWJGR3gtTjE0Y2xDM1laZUVid2tHLXA4Q2htSWVvSElYNVk?oc=5",
-"date": "Fri, 27 Nov 2026 21:02:00 GMT"
+"title": "🚨 Jorge Sampaoli close to taking charge of Algeria (reports)",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFdHLWo4Q0N0TGJjaEdaWXp1aG1JalI4ODhGWGh6WHB0d2VyWHFSUXhHaG5HTGU1V3pHMUJ5UGRnVFlaSi1DRmFEZmkyY2s5OElqUnBXOTluYkRYekRwRktEOU5sUmxzMnFqWG5fN3RjTlY1WVdVeWVRbUJlXy1zWGVZb1BQZTZjTVo0TS1BXzlaQ3JP?oc=5",
+"date": "Fri, 04 Dec 2026 08:24:00 GMT"
 }
 ]
 },
 "Argentina": {
-"score": null,
-"tone": null,
-"volume": 0,
-"label": "no data",
-"headlines": []
+"score": 41,
+"tone": -1.77,
+"volume": 3,
+"label": "strained",
+"headlines": [
+{
+"title": "Barça's teen star sends Spain into U17 World Cup grudge tie with Argentina",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTBGUm84Y2F1MWdoVHRraXpYSUxhSUxmYUhoZFdidmVwSzJRNzdJdUR1OEZiRmVCczE2ekhDZnk3aDRBVkFGYUNkLVhZVHd4TW8zVFQ4bGhyVjNCZzhCUzJDYS1zMzFHMlpTeEl0ZVJQb2NSWjZZN20wejFCWXpMRURjQ0dIek05WFNTYTBoQXJyXy1qRFNGOWtDOHNSZw?oc=5",
+"date": "Fri, 04 Dec 2026 11:21:00 GMT"
+},
+{
+"title": "How Argentina's Junta Botched Its 1978 World Cup Sportswashing Plan",
+"domain": "reason.com",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2VFcjJIc2RNTW9aTHJkQmkta0JQZkk5Y2l0QVhVYmxjdUhHaEtIcVlLcjBlc0VmNmZPanpLaERKMWxoVVFvaDU1VWN0VUdKX1FZS3M5azJQS1NpUU5CeXM4dUtEUUNLNW5RNHlHMVBVdGxoYnVzbm03dXh2d21JTm9ZWHdiZ1JFZDNmeVVCcw?oc=5",
+"date": "Sun, 29 Nov 2026 08:00:00 GMT"
+},
+{
+"title": "Germany women suffer surprise defeat to Argentina in World Cup warm-up",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmp5WmdKaVBuRXJLXzQyMlhEd2VRcFNlRkFidS16MkN2eW5ZazQ0RkFUZHZyOU5GWk9NVGFVZ09vYXoyTS1yWUtVZGd6RXkxVTl0d3RKa1VWWnlnemx6ZjJFeEpiSEFDYi16WHRXT2hYOWdfSTB6NjZBTEJpWVN2eGdFdEZiX2dZb3JHdmNPUC1mNFU5b1hF?oc=5",
+"date": "Mon, 30 Nov 2026 02:33:00 GMT"
+}
+]
 },
 "Australia": {
 "score": 56,
-"tone": 1.3,
+"tone": 1.12,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -51,82 +70,82 @@
 "date": "Fri, 27 Nov 2026 22:36:00 GMT"
 },
 {
-"title": "Senegal knocks Australia out of FIFA Under-17 World Cup",
+"title": "Australia 0-2 Senegal (Dec 1, 2026) Final Score",
 "domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEIyTFhjVXhwTFJJRkd6b3VmZDliUUZTMmNEOXdSZEVXWUthc0FPN3FXRmNhZUh5MlgtZzJ1RlhEWElnYjFiNVM3dklnLVRBUXdVVklLMmI3ZGJNWmo4X09hb3ROb1lnVHVEWHZpd2VQUzRsbnBiS3o5VEFROEsxeTRHLVdsUDdlelo2TDZzMG96WlQ2?oc=5",
-"date": "Wed, 02 Dec 2026 03:48:00 GMT"
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0E3d0RhZWl3U3Fzckx1a3ktQlRXMHhOeWo1VXZSVGxkdERDZ3l5X2xQQW0zdUNBYk1qREZOeE4zd1JLQnFjUGlXSkM2NFJXaWg1VXV6UzY2dzI2eExOeHc2WEVMUXFlUUdoNVJwNWptTnFMMFhReTZsMGd3UGhFZV91N0g?oc=5",
+"date": "Tue, 01 Dec 2026 08:16:42 GMT"
 },
 {
-"title": "From Chanticleer to the World Stage: Vuk Velickovic Represents Australia at Padel World Cup",
-"domain": "goccusports.com",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzRBQ1Y3RHY1TG1YaHJOd2VYdVFRTy11RXpuVWFreHJ0Q2xXcDFJQks0dU5RT0Y2a2kxRVU3TlRIMHgtVHNCYUd0dE5mWGlZTWFKT2FDZ3A3UzlJbE5WMzN5bkRmQWszZW9QMHoteUVSa3IxeGRKeWMyajFVZnFMSjJqNlI1RGdHOTVHSTM3MS1iNDhZQTk4Y0RBOHlydzEwTVBIcURoU2dqN2J5a0U2WVdwQ3pHc2JSUVo3Y09YamRyOVQyX191OVZGeXB3d21KUTR3YVlNa2E?oc=5",
-"date": "Thu, 03 Dec 2026 23:38:07 GMT"
+"title": "US defeats Australia 2-0 in 2nd World Cup win, securing spot in knockout round - ABC News",
+"domain": "abcnews.com",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXBTR1FFbWpiY0NHdTVrbUJWMThud1VCeUdjdUxxMkNya3FSWFR3eVZ5VzhxQzh3dENoclVqRGZBRVgwU01OcS1CNEJPeF95cXhocWN4c25VX2Vya3RvemNxWUh3cE1Fay1tMDdJS3ZtYzhOa0Q2d202b1ZhaFZnOGJkdkUxWXFsM1FidnVVTHBMNzjSAZgBQVVfeXFMT3owMXU3ejVNb3AxWkItVllZMkZJNDZUdGhMT1YtcGt1WlVrcDJnQkZ0bzN1T3N5WkppLXdPVXpvazN1NUE1ZnoyenRka0lZT0szQ00za1FsZ1FJWDdZS1owU2JuVkR1SnRrWjFmNlV6SHJSeXFDcV9GcmMtUVlaLVlTdXU4NVotdThxNzd1UGV3bG4xYjBpYXk?oc=5",
+"date": "Fri, 04 Dec 2026 12:25:48 GMT"
 }
 ]
 },
 "Austria": {
-"score": 57,
-"tone": 1.3,
+"score": 54,
+"tone": 0.79,
 "volume": 3,
 "label": "positive",
 "headlines": [
 {
-"title": "Mac Forehand preparing for first World Cup of his season in Austria",
+"title": "Austria claims first IBSF World Cup victory in Skeleton Mixed Team",
+"domain": "www.ibsf.org",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2JuRXliRFlKTnc4Y09kR3lXZzlWLWxWX1JCRkl2ZDVKam94Smk5UmoySEEwRHJpakFZRlJQOTRFTXh4X08wSWdGNm1zc01haU9ZQ2V5UlQ4NjlLWC1mbzczRTIteEVwYmd6OXlPc2hfNGVmUjNIWmU4Q3VnVkhMT0wzREVHZVEta3ZURXJoLTNqc0c5UjVzN0NIbVNreVBvQTlzTA?oc=5",
+"date": "Fri, 04 Dec 2026 17:32:57 GMT"
+},
+{
+"title": "Park City freeskier Cody Laplante wins season-opening World Cup in Austria",
 "domain": "www.parkrecord.com",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEJvTGNqZEN1OU5wWEtSOG9ESlNUelFkaU5QaVlUd0FwZnpIT3NXRFpSeVc2QWhkNk05cU1WVUIzWlp1RjhJcHJNX0hGLTl0OFEzdlNEMUZFOHlYUGpGaFdaa1o0a3pGS1J0ckN4WkdqdlNuWk1wdFJaVFI5bTY1OWpnbEZpZTJwQWF0R0dhcjFjdGVSWkxRR2NtLTVqb2g3THM2VWZPUGhvUQ?oc=5",
-"date": "Fri, 27 Nov 2026 19:30:00 GMT"
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTI2MURVN3RUeWlybmlXNFplNUtoU2xMejRuMlhnZm03d2NmS0EyME1lMlhJa2tEOVVER1MxeWtmaEhyYVIySm1KdEMzb2hIbzNuYUt6dWFkUUZxbkt4eko4NS1WLTM5Rkw3bU5LNzNYeHFSZDE5ZXNWUHFTcFc1SmVaQU9fYThtQ0JnT1p1YXZtTXFNRHFDTzdZWmtKYjhhUFZzeDhKOFNJbGkxYkN3N0owVQ?oc=5",
+"date": "Tue, 01 Dec 2026 22:30:00 GMT"
 },
 {
 "title": "Austria World Cup Biathlon",
-"domain": "www.idahopress.com",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYS1aang3V0xXNDBnQUZHZGhxWFc4S2YtT0w4YlN5anpfSzQxV2NmaWZGclhXbU5IR3MtUFF5RmpRRFhsb3VMNVQzanJ2alBSaExQRHJ3RS1UcGpXMGxDMlgwanNNdGJjVUp4MDZmMENjTkVzdWJIRUlhTHNhQmVDSU1CR2lPYzJHLTI0UUQ1NlNlaExnczVQZ3VDSHkwU3FaVkRuQkFJSFBwM25Ua2l4WmxReXROV2N1?oc=5",
-"date": "Fri, 04 Dec 2026 14:14:44 GMT"
-},
-{
-"title": "Austria women face Switzerland in World Cup play-off without a star player",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KUVBxYnRmcFlreW91LTFiT1RvbnZrT0ZzNTR3QTZlRS1rcUEyN1JEclZWNExHNWNfaHJwTmc3U282bTMxbmdOVXp5RERfdWc?oc=5",
-"date": "Sun, 29 Nov 2026 13:36:00 GMT"
+"domain": "www.wvnews.com",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3RlMURsY1pMSHd1T3RaOE5HdlQwWklRMDltNUtiQWotc3NaVTdlWHU2SV9mVDF3WnZkbEVnMnhxbTlHUWxOZ1hlal9Za0l5U0M1cFRHZmYzanhKUi1nb050cEo0LU5WWEpEdmtxWFM1ZWlWVmVvWFlodGpwRGpCREdJVUV1U3FUYURtN3VYNERkM1BXVG1PVVlVMHRkd3hheHVCZ2FmaGQwSDN5?oc=5",
+"date": "Sat, 05 Dec 2026 14:13:53 GMT"
 }
 ]
 },
 "Belgium": {
-"score": 51,
-"tone": 0.26,
+"score": 48,
+"tone": -0.36,
 "volume": 3,
 "label": "neutral",
 "headlines": [
+{
+"title": "Cedar Grove-Belgium Football Schedule",
+"domain": "www.maxpreps.com",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHlWUl9pc2tGeGtWUGlzTU9OenJaTUNBemZSLThuUFVMWDNwaW9KZzQ4MnFYTS1aVDRCUURtZkVwbmNicG94dWtCTGZDdUNXQXVFUUtJQ0d3bWk2aWM0VDlGNzZCQWcwV2twS3htU0NKclJfNTBDV3J5cjRaZWRQZDNYNl96cGthWEJpekFrRQ?oc=5",
+"date": "Mon, 30 Nov 2026 15:32:30 GMT"
+},
+{
+"title": "World Cup Odds: Spain vs. Belgium Lines, Spreads, Betting Trends",
+"domain": "www.vegasinsider.com",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ua05DNEtEWS1HczVfUzNpR0ZaWVBkYVRHMnVPQWkwYXBrQ0xackhWMG5iTlJhTGQxSWpUcXVUZERCQWNOOGxtZFJPU1JMMEt2Zjd1YzRtWXZHblJXNzNzQVFSUGN0UHhsS2JnMU1haUZwTi1QTS1kTHBB?oc=5",
+"date": "Tue, 01 Dec 2026 08:00:00 GMT"
+},
 {
 "title": "Belgium 2-0 Saudi Arabia (Nov 30, 2026) Final Score",
 "domain": "www.espn.com",
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdkdoV2JCbzlkLTlKS3YzQlVRQ0F0bGlhZVIzRkd4QWRRY19Ia2FuSzBIeDR4LWlVUzlIeWtyeXVBRWQ5Z3BmSTcxZENNR0s4Nm5sNHZIZDBUa2hfTEJrZFFtS1ZBbGpwMWExbXl5UUp4bTZsTGtWS0VQVkVzOUd4TEwyQzRZdnBM?oc=5",
 "date": "Mon, 30 Nov 2026 08:00:00 GMT"
-},
-{
-"title": "Việt Nam third in U17 World Cup shot conversion at 40% after 2-3 loss to Belgium",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWckpISGRTM3dVc2MtVU9LSU9lY2RieDIzY1pCM1d5ZDh2QmRjLUlDUktUXzl5TXJnRkh4SDBCcHROSXJCQXlva0k4dlhIZmc?oc=5",
-"date": "Mon, 23 Nov 2026 08:00:00 GMT"
-},
-{
-"title": "U.S. MEN’S NATIONAL TEAM EXITS FIFA WORLD CUP 2026 WITH 4-1 ROUND OF 16 LOSS TO NINTH-RANKED BELGIUM - Shelbyville Times-Gazette",
-"domain": "www.t-g.com",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLXh3eW5UMkRyTUxQbW5oTlFZSEdydk1CZEVuUjFYQ0ZKYzRPeW5OUXI4dnRzNl9pZzBFeXQ4a1NZT2FMRGk5NTVYSFNGZ3pWVlZabS1wOEVfNWpIbElWZ09qLTRVQ0lxMGtTdVJNdjRpZll6dGNFU1piMzZ3TENxY2tBN3dkanpxeTVKRV82d01SX2ttaHVsTHkzRkN4Nm10VVV3TE1tYWRPWWNBUWdFelNIQWR1bEs3ZmRxN1NvbHVSUlowVW5qWHFaZThWR0xEYXVPTjZPbGswWjVrS0E?oc=5",
-"date": "Sun, 29 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Bosnia and Herzegovina": {
-"score": 54,
-"tone": 0.86,
+"score": 52,
+"tone": 0.42,
 "volume": 3,
-"label": "positive",
+"label": "neutral",
 "headlines": [
 {
-"title": "US defeats Bosnia-Herzegovina 2-0, advancing to World Cup round of 16 - ABC News",
+"title": "What to know about US soccer star Folarin Balogun's 1-game red card suspension, why team can't appeal - ABC News",
 "domain": "abcnews.com",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3kyNkg2dVRfd2ZZZFdvbHhIS2k2bktDSFY4VVhZV3JKR2NINXVwb0Q1SF8wSnNvNDFxbTJUTUdvcVdqdUMxa1RQcTRraTF4TjFyNzZUWFFTX0dicTAxQzM0aEROR3RIclBRRWpZYmVEclRYeEdlN0VHSmJ3amRxbjRhaWU0aU1pLUk3OE16Z0hEYUNVcHBZcVg5X0dFYjNVRGRzLTlNbmtHS03SAbABQVVfeXFMT2g1NVF2RVlXZW9BV3dMRVk3bU9KWmlLR3k2ckFKRndsQmJfdi1BWkZpMmJ3QzBSYTNIN0NuSEdGUTZTM0VnVlN6NVBkMEdRZXp0M1RfX2lGLVpnN1haYnZnMkJESzFRZ3Q0WFAtVmlmdDFNS0Nxb2FXZ01PUHZYdXJYbkcyQkI4RWw3UFRwZmQ3VmhQcHJ6MktCbkR3dW1RZmdlbGVvc3RYX1NRZ1N4TnM?oc=5",
-"date": "Wed, 02 Dec 2026 09:41:16 GMT"
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODhnZnRkRTdiLWtrV2RZRVUtb2NteHQxV2lMNU1EdzFXOWlqeXR4X0RKaU5OWTlBY2RzekdDNVVBeHdtUXV4UHhOb0ZHQlNhLUhPd2lDYU8zcmhxb1B4N05MY0RpaDFxYS1nSkVJNXF4RVQ1bFpVMnFVWEJ4R1FfQ0pSd2RVYlVwNnZxNG9VdnN0VWtIaXZYUdIBngFBVV95cUxOcVRwamkwUV8zWm9sUkM4dWtMVHhkOW9PN1l2Y3pBWmFSTmo3S0gweXprd1cwWDhndzJBaVBiQUlrZUIzMzZCNlVyRFFiVFAxNDd3cGI5eDVsZFRMSG5Vc1hEMmdQMjFDOERKejAtbkdqMDBjWXJMaHg5QmxKZ2JvelJONklwMElNdnBfNzB2bWJFU0VxSjZ4UmhFSE5xQQ?oc=5",
+"date": "Fri, 04 Dec 2026 01:36:04 GMT"
 },
 {
 "title": "Italbasket face Bosnia and Turkey with World Cup place still in the balance",
@@ -143,11 +162,17 @@
 ]
 },
 "Brazil": {
-"score": 56,
-"tone": 1.21,
+"score": 59,
+"tone": 1.77,
 "volume": 3,
 "label": "positive",
 "headlines": [
+{
+"title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFoyTlVZSWxWT290aTIycTc3UlUwUjQtSHRkeEU3akd2XzlDc1FYbUQzeU9BMHQ3TmRrMmVxSWVTN3gtbDhLZWpHeUJoVV95aGRibFhFNTMwd2RETWJVRUVCcDBmYVVNcDlQMzJjdTBoUlpvZmx3RmdEcXdSR1RTNFFHYWo?oc=5",
+"date": "Fri, 04 Dec 2026 22:21:00 GMT"
+},
 {
 "title": "Where to watch: Brazil Football Awards to air live on CBF TV",
 "domain": "sports.yahoo.com",
@@ -159,18 +184,12 @@
 "domain": "www.bbc.com",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ONjZ0Vk95MGYySGM1ZHlkX0czcVEzQjF6YVVIdzR2RW9VN1ZiYzlLb243dUs2NnZDa1BJVWZiV2hRRGJ4clk3bHZFVi1PeG8xZnBIQ09GUFlrd1U?oc=5",
 "date": "Mon, 23 Nov 2026 15:29:55 GMT"
-},
-{
-"title": "USA Fall to Brazil 92-88 to Open FIBA World Cup Qualifying Window 5 in São Paulo",
-"domain": "www.usab.com",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFpaamQtSVpjM0o4VVpkYUZnMXo5WU1abjBjUm9Md2lnT1ZjWS1sU2ZpXzdEaEl2dHFxeXVqdGltVEVhV3Fab2xMaFl0cHNfTVBSVG9OMHdoRXZrcUltZ1VLN0p1UXRyQVJ4dWtsWS1GNTdNMkRMSG94NTI5Y3g3emlsNFAwd2RWcmFVemlJQldITG9ta29zdE1ZTUt1U2ZMTXY0?oc=5",
-"date": "Sat, 28 Nov 2026 02:03:07 GMT"
 }
 ]
 },
 "Canada": {
-"score": 56,
-"tone": 1.27,
+"score": 57,
+"tone": 1.34,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -187,77 +206,52 @@
 "date": "Tue, 01 Dec 2026 08:00:00 GMT"
 },
 {
-"title": "Canada Secures Spot in the FIFA Women's World Cup 2027",
-"domain": "www.netflix.com",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEtLVm1EaUo5VUVSR0RrVkR1TlRqV1ZlRUZJWFh2aE9HaXU1Vi1hdFhWVENsTVZsODdjWTRPeTc5S0NsdmZKdTRnMUlucXhmWmlxd0hjd1p0LVBjRzVRbllSWFJWZ2ZiMEJ5QUozVHY5YmtsWnhBWkZxZlU3TWpCSDZBMlMtMTVKQ1E?oc=5",
-"date": "Sat, 28 Nov 2026 22:32:53 GMT"
+"title": "Jamaica, U.S., Canada and Mexico qualify for 2027 World Cup",
+"domain": "equalizersoccer.com",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlIyX0N4cTJZMllOUG53MlNDNWh2TmdFbkZpT3NrYmw4Qmh2R3NjZkRmTEJhcjFqb3F5VEhyLXduWF9OU1NYUlQ5VUpvTmpnNVVHUGh5cjRwUHJBMm8tN3MwVmVxZDR6ODB0UXNQQjdWQWhMa0hZSkRiY3o2RmM0OExtbWpOaVNoYnF3dUpnaGVRUXJLMGROYXExVjY?oc=5",
+"date": "Mon, 30 Nov 2026 01:19:17 GMT"
 }
 ]
 },
 "Cape Verde": {
-"score": 58,
-"tone": 1.61,
-"volume": 3,
-"label": "positive",
-"headlines": [
-{
-"title": "New Zealand police dismiss rape allegation against Cape Verde soccer captain and charge accuser",
-"domain": "www.postregister.com",
-"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVEFmTVhkQmRBMVU3dnhndHlpcEFoWFpzMWNibXQyS0I1M0hRWnVTNk9YNTIwMnF1bzZYQmdoa0Y5amV1RE1LUmgwazF6b0FWMmxWaFUyTHNQQ3hweWVwcDg0dDdrbElIcGlITl9tc2dSSzItaENoR045Vkk1c0tBNlJndWFfc3pfQ3NQRGFlTGdPWlhvUFJISXNxd05Cd1lldDBPZVlWVFljbmYzTmdWWXZYOGpvMkx4UnROa2NtLTUxbEVYeTBaOU1TcG9TTWRaM3NzblREUFdjOXpPU3ZVME56dFdIMnVEb2dVT01HVU01Qktkd1ZaNVYtMzdlSDc3MHlsUlJOLW1IY2FZREE?oc=5",
-"date": "Wed, 25 Nov 2026 22:57:07 GMT"
-},
-{
-"title": "Making connections, World Cup and more everyday reasons to give thanks",
-"domain": "www.ajc.com",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnlxeVh3a0dhaVJ6RlVtYV9MV2t3Zl96bnFvUVRyWWdkYlNaNlZPMmZuVEltN19WeXdNeXlLLVlmeU9VcHRYTTVlMVlycVBhblNfYUNtd0lONm1xRDE4b1JuNGhxaHYwRE1VOXROQ3dJMUpDUVVubGE4aWNpbU16VW15YWN6SHI5amhaWTZ3VENveUQ3THBLSEZqSzBVbzd1c19zYjhZMDk?oc=5",
-"date": "Thu, 26 Nov 2026 04:05:28 GMT"
-},
-{
-"title": "CAF Awards talking points - Hakimi's dominance, Cape Verde snubbed, and excess Eto'o",
-"domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdE4wdFJqUlhpdy1zZUhncmNlaC1ON1VueFRtSEtxZWNjclEwdDZBYkU3VGEyQlZaYmNraVdmeFM1TEg3ZzNMUkwtM2tlNHF1TGplNlJJTVhOeWhkX29IZ25iQ3pLYllOVmxXdHIzU2VELXRNeF9iSnVLZDZEZ3locDVFSlBqeE5yVFBCTnY3czFEbEFhbWcyWnlB?oc=5",
-"date": "Thu, 03 Dec 2026 06:11:00 GMT"
-}
-]
+"score": null,
+"tone": null,
+"volume": 0,
+"label": "no data",
+"headlines": []
 },
 "Colombia": {
 "score": 48,
-"tone": -0.33,
+"tone": -0.38,
 "volume": 3,
 "label": "neutral",
 "headlines": [
 {
-"title": "Honduras vs. Colombia (Nov 24, 2026) Live Score",
+"title": "Egypt 1-2 Colombia (Dec 1, 2026) Final Score",
 "domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiRnZxTU5fZWV4a2NkNHA4SHZZUlJrSHFOWGJRSko0T3h5Q2NiUjBYMllvLTBxN015LVNyeDE0ZzdVTlhCQXVWSHJMSWZlbE1NOXJOdGdkZTh6eXh1a2dNOEln?oc=5",
-"date": "Tue, 24 Nov 2026 16:26:23 GMT"
-},
-{
-"title": "2026 Dwarf World Cup descends into chaos as Morocco and Colombia players erupt into a wild brawl",
-"domain": "www.marca.com",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQlM0U09pcnMzNjJwQ2UwLTFhOVdTMkVacVVsblJqNDNxanlqMGhacDNWYUJOc1cwR1ExM3ZkUm16eVc4Y2ZJUGFMQ1lNbFEtdFVkT0Q2Y2RaVmxfRkZYVmNXNWttWExUMUptbnVlbnEyY3dIRmFRYlU4bDRGVkNBTzg4VDFQUnF0bzVidnBYQzNldzJ4UGw2eWQ5QUctLUVNeG95N0RzSHhvT19pQ1Z0MzlCVklfM19sczZBQi1BMU9JSzFRVnRSX1VRY2U1QlZNRmRNNDZpYm5jWVhiY3Nxb2xxX2TSAeQBQVVfeXFMT0xYU0lrbUhaY2JTa0V1bkRnMHFEcFFaSkY1WS03MVZOZ0M2UnNMeGNXdzB1YjkzS3FhVnliVV85TUV3enl3ak9tYnpPUDVjZ3hFSHZKYzhJXzBaUnR2SDdNaGZUQllQcHd4emppX3BGbEVFREx1Z01RSlVtdzVpamloa093TUJQU3NISUU2T3Jad01FUmlfdWM1cEI4d0hXWkNKbVZ2MWJLNnRWMFhtYTZpX1dTTVBKWVdhRnFuNGJIZVg2aGdkRzNRQTdqOXlNM3Y0U05Xdkh3NXpYWDFSMTNELWNy?oc=5",
-"date": "Tue, 24 Nov 2026 08:00:00 GMT"
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmhNMlZMdW9fUklONkx5UjFXYXJkYjJCWEVaTXRLU0VkWjAtRjlucEpGVzlDVVdoZmtYUy04NWV6NjZUaWVvX2JTdXpWM0o5djlZdkpsSG5EQndGenFRTXRoYXdDdEZGbjBKaTdTZmRoNlRzdXpnZ1FPRnBhT1YzWg?oc=5",
+"date": "Tue, 01 Dec 2026 08:00:00 GMT"
 },
 {
 "title": "Samuel Martinez scores knockout winner for Colombia at U17 World Cup",
 "domain": "www.liverpoolfc.com",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhGdmxkbUpCbktKajFBSTlkYThsRGY2RF9UaUhiWlQ1eFF6ZGZrMDB2UmtDYzZPRDRDblVCN01HM29FZVFYT0xEYXdfdEg2UElBUEUtZHpndV8yVUFhU3J3ZEFFNjdXbjVFckNsU1JaZDdVSExZZmVqSGtuangzMDU1V3l0VjZUeDBDdURSUVBJODd2Um1BaXZaUDZKVWNPWkZR?oc=5",
 "date": "Tue, 01 Dec 2026 18:12:05 GMT"
+},
+{
+"title": "2026 Dwarf World Cup descends into chaos as Morocco and Colombia players erupt into a wild brawl",
+"domain": "www.marca.com",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQlM0U09pcnMzNjJwQ2UwLTFhOVdTMkVacVVsblJqNDNxanlqMGhacDNWYUJOc1cwR1ExM3ZkUm16eVc4Y2ZJUGFMQ1lNbFEtdFVkT0Q2Y2RaVmxfRkZYVmNXNWttWExUMUptbnVlbnEyY3dIRmFRYlU4bDRGVkNBTzg4VDFQUnF0bzVidnBYQzNldzJ4UGw2eWQ5QUctLUVNeG95N0RzSHhvT19pQ1Z0MzlCVklfM19sczZBQi1BMU9JSzFRVnRSX1VRY2U1QlZNRmRNNDZpYm5jWVhiY3Nxb2xxX2TSAeQBQVVfeXFMT0xYU0lrbUhaY2JTa0V1bkRnMHFEcFFaSkY1WS03MVZOZ0M2UnNMeGNXdzB1YjkzS3FhVnliVV85TUV3enl3ak9tYnpPUDVjZ3hFSHZKYzhJXzBaUnR2SDdNaGZUQllQcHd4emppX3BGbEVFREx1Z01RSlVtdzVpamloa093TUJQU3NISUU2T3Jad01FUmlfdWM1cEI4d0hXWkNKbVZ2MWJLNnRWMFhtYTZpX1dTTVBKWVdhRnFuNGJIZVg2aGdkRzNRQTdqOXlNM3Y0U05Xdkh3NXpYWDFSMTNELWNy?oc=5",
+"date": "Tue, 24 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Croatia": {
-"score": 55,
-"tone": 0.95,
+"score": 52,
+"tone": 0.34,
 "volume": 3,
-"label": "positive",
+"label": "neutral",
 "headlines": [
-{
-"title": "Croatia 2-4 Argentina (Dec 3, 2026) Final Score",
-"domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaV9fX2xwWDQ2VDIzM1ZrRm1jVngwekpfS3RQV0t2Z240MXNZZllld09NRlh4aUl1VFp2dk85djJuemFmTlh5Z3lXaHhSNHVMNGk2dVRzaFIzeVNicEVIbTlHU251bGU4cGhreWV0bmdUNkZSZWRLTFlocHNidVFvbGlBbUc?oc=5",
-"date": "Mon, 30 Nov 2026 21:32:02 GMT"
-},
 {
 "title": "The wait is over: Croatia return to the World Cup",
 "domain": "www.fiba.basketball",
@@ -269,6 +263,12 @@
 "domain": "www.olympics.com",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTnBQbDJtMl80VTBOZTZhc3F3LXREYmNQakhJNjIwTVFjQzJqc192WS1TQ2JINlFNVVFDd0xXMklmaVFqc3BIU2lQamstNmg2TVhBN0RUMHpnNE9NSW13LWhxeDhaMDlmaUdVV0E1RFNrdWI4VHF3SWcxNks1WE5VUTVwQnU4Z2tQTFVHeWxMV3pDYkVVMkNGbm5B?oc=5",
 "date": "Tue, 01 Dec 2026 10:40:00 GMT"
+},
+{
+"title": "Croatia U-17 World Cup ends with defeat to Argentina in Qatar",
+"domain": "www.croatiaweek.com",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWThFR013aUtndkNWSjhtY2pneG5hYlRCOGxyUzZfV3dDeWpJaFR1NWoxMnNpTzkxZjZLLW5TbXVTbW5VNk9BajVOZmdjd0dnazYtUWtseHFqNXUxWW1aMkFBU2pLMVVWZFNZTjBvNUpoNl9FNEF3YXVjbGh1ZTJ0enc0eGZ5bnZOSmNoRXN5MGlCNzYw?oc=5",
+"date": "Thu, 03 Dec 2026 15:53:34 GMT"
 }
 ]
 },
@@ -285,24 +285,24 @@
 "date": "Tue, 24 Nov 2026 04:22:55 GMT"
 },
 {
-"title": "Curaçao U-20 women's team opens camp ahead of 2027 CONCACAF qualifiers",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0Yk53dGFlVFpSTjVKWlhUMHdsWFdmZFk3eTk4SDhvU3N1dXFqRk5uLWJRX2xxZUpoaUNOMkowR0ZuWV9Sd3lxaklaRzduQ0E?oc=5",
-"date": "Fri, 27 Nov 2026 22:03:00 GMT"
-},
-{
 "title": "Curaçao’s U-20 Women’s National Football Team Begins Preparations for 2027 CONCACAF Qualifiers",
 "domain": "www.curacaochronicle.com",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3JqRzFEbE5vcGFUUVZVUFdWRXNZQ3U5QkJhZ2UyNUJIN19RUC1yeXB5bzRmYkN3UFJTdnJ0Um5Mbk50M25Hdmsyd1piUFNaZld4ODJKSWNpV1pBMnZDbE9qY1FHVk45S1ZhZ0QtUWxfVDNld3phUG5XVmI2U1F5ajBFdDg0c2VNUm02MUwxbUVzUFhqYXdWQjd6WlZhYkI1QXpYd2tzWGdiLXpabkdId1lpd3g2X1VlQThfYUo2TDFnN0NaX2FXZldzSlI4aHozU3pIYQ?oc=5",
 "date": "Fri, 27 Nov 2026 20:10:08 GMT"
+},
+{
+"title": "Curaçao U-20 women's team opens camp ahead of 2027 CONCACAF qualifiers",
+"domain": "m.dongqiudi.com",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0Yk53dGFlVFpSTjVKWlhUMHdsWFdmZFk3eTk4SDhvU3N1dXFqRk5uLWJRX2xxZUpoaUNOMkowR0ZuWV9Sd3lxaklaRzduQ0E?oc=5",
+"date": "Fri, 27 Nov 2026 22:03:00 GMT"
 }
 ]
 },
 "Czech Republic": {
-"score": 54,
-"tone": 0.88,
+"score": 53,
+"tone": 0.62,
 "volume": 3,
-"label": "positive",
+"label": "neutral",
 "headlines": [
 {
 "title": "UCI Cyclo-cross World Cup Ostrava 2026 Start List – Ostrava, Czechia – Elite Women",
@@ -311,22 +311,22 @@
 "date": "Fri, 27 Nov 2026 02:00:34 GMT"
 },
 {
-"title": "Italy v Czechia: Preview",
+"title": "Czechia v Canada: Preview",
 "domain": "www.daviscup.com",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTNIVXNrRFhJcl9RSFc3R0VUTWMzZmdtZUc0R2I0QUVQRnlmbmhRcGdGclNVa3JnbV9nMmYza0lvSG9uaEVGaEpGUmV1eWh5TnNhZmlMRTZGTnpReWk4S21JOEZTT0tqR1ZwbWt2ejVTTHFBMlZLM0FYVEpCMUFfRDdxc2N6S1EwSkxfU2kxVUd3S0E?oc=5",
-"date": "Thu, 03 Dec 2026 04:46:04 GMT"
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwNlNVb3dQR1JVbDg3dk1CNG5hN0JXOENweFU1ZFVHWTJESlpBZm5wc0RTVDdrdkJZZWZzekNwQzNqemlFenU3Y0J2cDZvY0dOdWRLTTluSlRqa2VHV1lPZGFwdmU2cWRw?oc=5",
+"date": "Tue, 01 Dec 2026 06:06:59 GMT"
 },
 {
-"title": "World Cup Tábor: Thibau Nys secures back-to-back victories in elite men's race after dominating opening rounds in wintry Czech Republic",
-"domain": "www.cyclingnews.com",
-"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPb2hYcnFsdnZaeFRUc1huWUZWS2hRWUpfOFpOY2ZRMTVweS1lNzVGWEsyZ0lTYXBfNmpYVHpVeWhYTG82SVQwWnhjY1NnM1o1YUxmSURuelZ0Rm5vTnVyUHctUjc2aHduSDU5V0FxQ1NGbHZqRjh5QTNYeEFmUFZ6Z09QR0ZFMmEzWWdKS21tbTdsUFFWVmo2czYwQVUtWHZKUUhTNk1KZlFlcXpzMzNyNGlfM0p0OFNMb2haX0VHYUJONElNMExTcGxtcnZaRS1ZSHBaYmM5N0hSQXdWNWp2Q2FKTEFyUlRnajRpZXZHalFFRmQ5MFhDdUphWDh6dWQteElQdHVTUmxiNE1uZFE?oc=5",
-"date": "Sun, 29 Nov 2026 14:45:57 GMT"
+"title": "Czech Republic Europa League Soccer",
+"domain": "www.bdtonline.com",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJjZjliRG1OZ2J2aDBtMWtLR29rNjF0VEp4WHJzbUVsenpDUnp1T3dzRnplWnpZTzc4NUZrellWZTlBazRoSU9yYXYwS0puQldwQjUydUJjV2hTVWVVRS1GNjNsbVdaaXk5UmpnMXhXalg5WnpzSkVRTDRKZVhicURHRGhZZFJJUlBHUnJXWDhhcGVhRldfYk1WdjY4MFQ0OWdWR1NlOG41Q3E5UGlNQWUwWGNsSXRsVTh2U2s2WkRfUVVqSmpnTzQ1a1Y?oc=5",
+"date": "Thu, 26 Nov 2026 19:39:52 GMT"
 }
 ]
 },
 "DR Congo": {
-"score": 50,
-"tone": 0.01,
+"score": 47,
+"tone": -0.63,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -337,22 +337,22 @@
 "date": "Mon, 30 Nov 2026 16:00:00 GMT"
 },
 {
-"title": "Sébastien Desabre manager stats: Congo DR record, teams managed and career | All Football",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4welgzUmFuTWszQWdJTGFOOVZGVk4wR2NMYmZuUFdQampwdjdJSWdYMVlKV1RaeVhnMGZGOGNkMEF5eGhHRGt3ZmFrMkg4bHBOYTFrTlln?oc=5",
-"date": "Wed, 02 Dec 2026 19:08:43 GMT"
+"title": "Yoane Wissa - Soccer News, Rumors, & Updates",
+"domain": "www.foxsports.com",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SdHJjc2FjNzEzdm1NYkdOSV9YYUYycWhwZlp3bnJtc3p5TkNJWi1uc21XVGtoUzhTaE5rWFlBMVdzTEp2bWRfQTlFZXVjeldHTmRiclZUY2ptOXFMcnpGOQ?oc=5",
+"date": "Tue, 01 Dec 2026 00:35:12 GMT"
 },
 {
-"title": "2026 WORLD CUP CLARETS",
-"domain": "www.burnleyfootballclub.com",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5Ql9OZlBkdTVJb2NGWTA0LU9sVDhWdTRjTGljWV9GYXRpTU82dkFyaHRRbG9VTDJZanNoWFVIQmc5WHkzR3cwcVQ3NUdQb2xpS1NSNDJLM3RoczUybk1FMl9RVUNpUzh2Sm1mWmRieVNEdjNkTVNYNWpoeC0?oc=5",
-"date": "Thu, 03 Dec 2026 05:21:03 GMT"
+"title": "Congo DR Goals Stats 2010 (WCQ Africa): Over 2.5, BTTS and Clean Sheets | All Football",
+"domain": "m.dongqiudi.com",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOU0RON1pJT0tDTHNsMF9vV3lIdHR4VTlJRUtPMktpekNsb2IyanAwSFFJaHRpZ1FNQXNxd0JJTGswZkdPblQ0em1UelRIVjM2dkhZZlJNbFFPSG12MWQyXw?oc=5",
+"date": "Fri, 04 Dec 2026 01:57:00 GMT"
 }
 ]
 },
 "Ecuador": {
-"score": 55,
-"tone": 0.98,
+"score": 56,
+"tone": 1.18,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -378,10 +378,16 @@
 },
 "Egypt": {
 "score": 52,
-"tone": 0.31,
+"tone": 0.3,
 "volume": 3,
 "label": "neutral",
 "headlines": [
+{
+"title": "Egypt 1-2 Colombia (Dec 1, 2026) Final Score",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmhNMlZMdW9fUklONkx5UjFXYXJkYjJCWEVaTXRLU0VkWjAtRjlucEpGVzlDVVdoZmtYUy04NWV6NjZUaWVvX2JTdXpWM0o5djlZdkpsSG5EQndGenFRTXRoYXdDdEZGbjBKaTdTZmRoNlRzdXpnZ1FPRnBhT1YzWg?oc=5",
+"date": "Tue, 01 Dec 2026 08:00:00 GMT"
+},
 {
 "title": "2026 IWBF 3x3 Open World Cup",
 "domain": "www.iwbf.org",
@@ -389,24 +395,18 @@
 "date": "Sat, 28 Nov 2026 08:00:00 GMT"
 },
 {
-"title": "Egypt football fans pay tribute to victims of road tragedy",
-"domain": "www.aljazeera.com",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX2R5X25KOEkxZkM0NnNCNU14bU9EcUMycHlEMjdMQ2pqbHF1dTUxRkd1eFp1X2RvdnNudUFoTXVWcTNxbWJKNnpFckI0WnBCcGszV0ZzSlJNd2dhLUlWQTF4OFlidVFycFFQT3EtaFdRdmNTSnI4Y0FmY1NiMnFZRnRDUjl0N1BrbndyUGFqTFJ3NWxLZ01nSXhwaEVIZHRndzE3Um1reVdGc0ZxcEIw0gG0AUFVX3lxTE5SMnUtS0NfdzVnVUczSE5QdFJqUFRlS180MExYa1lOZDZ4bWlsTGxEcmk1VEVJTVR3TUdHdXZTdVVyYjlTSDc3bmhGcFJCYnduQy0wQjZieFVBZ0xsVGtaUk5BVGdWWEhUVFN4UG5WQUNxWWk1THoxUmlHczFkYkQ2T0sxeFF4TVNJRUVFejF1LU1uZGVubm9NZnJON3phdjdXMlNhaU0wbXg2bkNOQ1ZmMmZRZw?oc=5",
-"date": "Sun, 29 Nov 2026 21:13:39 GMT"
-},
-{
-"title": "Egypt face Colombia in crucial U-17 World Cup 32nd Round",
-"domain": "www.egypttoday.com",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnRYVmI5UW1kaGMxUGhqNEgxVDY3YmhweEhUT0lSZllmQkZTZzNLZGdUWGxDdXhxaXEwR05ybU13Q1MyNzhvUEFMdzRlckRFZVdXdU9EYXd1UXVUTWtKR3JsS1ZObEpZX2l3ei01Rk93WHNiQ0EtLVU4UTU0c1hjNWl1bmpsdV9lejdISVZQS0dYYTFqUjNDdTNn?oc=5",
-"date": "Tue, 01 Dec 2026 13:43:01 GMT"
+"title": "Qatar U17 vs Egypt U17: FIFA U17 World Cup stats & head-to-head",
+"domain": "www.bbc.com",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHcHNGYkszWUtFcTFSeno3dDlXUG9US3lCRmZOODYwVGdMVktUbTR1VU5aVEhsNmV0OWtkUHBkTFhBeFBCekpPOFIwdE9JVG45MXhra1p2bjgtM0dOQmU3cDVjRQ?oc=5",
+"date": "Sun, 22 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "England": {
-"score": 57,
-"tone": 1.49,
+"score": 51,
+"tone": 0.15,
 "volume": 3,
-"label": "positive",
+"label": "neutral",
 "headlines": [
 {
 "title": "Ex-England soccer player Sterling spared immediate jail sentence for dangerous driving",
@@ -415,30 +415,30 @@
 "date": "Wed, 25 Nov 2026 08:00:00 GMT"
 },
 {
+"title": "England’s Lucy Bronze: FIFA needs to ‘lead the way’ on equal World Cup prize money",
+"domain": "www.nytimes.com",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFZkTXdpV1dnVkJoZ3dNYTNyM2FWZTNzUXFTeFFRNjB6T0YxZm1FQ18yNDg5X0NxVzF3Zi1abEprcUM0YUk2TU1aUFlvMkFDOFdVdDg2Q1FhMTBBUXpra1hUS2xZTENrdnRJSXFrTFFrVDJGXzlHbXBpcE8wQUM1UEFBOHhjNDk4TXhDemFYc19WZTMxbXc?oc=5",
+"date": "Fri, 04 Dec 2026 15:24:54 GMT"
+},
+{
 "title": "Report: Ukraine 0-4 England",
 "domain": "www.englandfootball.com",
 "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNejM1ZUtzSDFOVnBQcW1YdEktSWk5djZkM2QxbE9JT2xIQS15NU9oYmdUQ0l2aUhTWHl0ZHUwUFB5Sk5SMFkyWlh6eEthMjkyeHNhWElTTUdSVWJVb3V6RXEwSTU3SFJIY2FxaW92c3k0RWJwT3pZMm0zRW43Z3NVSXFqZFZtTHAwTW1vbFF6UWhOOWFoUENjNnNidUk5Sy1MU3djZGFkVVNpUzktQy1vZVBrVWw4LW1KWGpGN2pLZmdCcDBfU29ZX3NzdUE0RUo1VmNPZnRGOGVYY0xrM1FvMlF3UVdTT0dGdk9FWG5veE5fTjZCcTYyQ2kwcG1fa2ZSd3l0TWR3RnVONjFhX3dMMUZWUGM0c0JM?oc=5",
 "date": "Tue, 01 Dec 2026 08:00:00 GMT"
-},
-{
-"title": "England’s Soccer Regulator Has a Serious Warning for Man City",
-"domain": "www.si.com",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M0eEM2aWgzMFJWM2VoNU5ZeGE0SVZLNGpRd2tpbXQ3SzVuS1JPRnBzS19oNEdhTzNrR1UtNXc4bVpaaEx3enNjZUdwdHg1dXB4RUNZeHpyTklLZGRXR1prUzl4cEFqbXpJLWY4b0JPNHFIcEY3dVZfdDFwdlZJZQ?oc=5",
-"date": "Thu, 26 Nov 2026 16:00:02 GMT"
 }
 ]
 },
 "France": {
-"score": 52,
-"tone": 0.36,
+"score": 54,
+"tone": 0.71,
 "volume": 3,
-"label": "neutral",
+"label": "positive",
 "headlines": [
 {
-"title": "France and South Africa lay down Rugby World Cup credentials in all-time thriller",
+"title": "Serbia 0-1 France (Dec 4, 2026) Final Score",
 "domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZldDUFFTQ0huWlVEamZRQXZ1cDFSM0FhVVZ6c0ExeUcwUUI5cmgxQ3RWUGNtcXdnODBaTHQyd1FDOU52dWZzM2h5NGFRSzBsWWF6dTduVS1qOXU4Y1BueWh5Vk4yZHlLUEhSSjY5Nmh1SHd1MTBZOXkySmxlczJRWDg3NXNHRl81cDB0ejB0S0VLbE5Kb1I5a3BKZG8?oc=5",
-"date": "Sun, 29 Nov 2026 20:52:00 GMT"
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sLXkyVlZ1elZ0NDFENWhreVZVX3ZseVZKQjVfMV9pYnI3WGFISVA5d3ItOUt2ejlnN3BrbFFqY1NxckR2TUwzcWhXWThnRHJsdVRQY1RQY3d2WjhEcUUtZUtidmJCUXJEY0ZuVnpoX0d3eGdFNGdkNUM0Q1QzRG8?oc=5",
+"date": "Fri, 04 Dec 2026 20:55:10 GMT"
 },
 {
 "title": "France name roster for third WBSC Baseball5 World Cup",
@@ -455,17 +455,11 @@
 ]
 },
 "Germany": {
-"score": 46,
-"tone": -0.73,
+"score": 47,
+"tone": -0.59,
 "volume": 3,
 "label": "neutral",
 "headlines": [
-{
-"title": "Ampere: U.S. Overtakes Germany as World’s Second-Largest Soccer Media Rights Market",
-"domain": "www.tvtechnology.com",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUVSRDducE1YV3RWbERUZng1dTFzc3FaU01fdmtPVEkxUndRTlRoeEcxUUpUR2w4U2FEakRIVVluVEdyVGZSeXhjNUY1RUItS1l2cW8zQTl4RkpQV3lxTmZ6eExKczFyU1d2VjlCWWg5cEdfVVBhb2UzeTdQVzR3MVFxSHhkQ1VFbFRZV0t4WGo1U2NpYy1sbGs0RGZoUmhsOVo2TWZXQ2hUMDBqUEhiLVViek00XzBPTUE?oc=5",
-"date": "Mon, 30 Nov 2026 14:06:48 GMT"
-},
 {
 "title": "Germany’s Laura Freigang suspended for anti-doping violations, will miss World Cup - The Athletic",
 "domain": "www.nytimes.com",
@@ -477,14 +471,20 @@
 "domain": "www.hollywoodreporter.com",
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR3dkVllvWUJ1a0FWdXV5TUVFZ1U1dkhPWnROSnBheEptRmJlT0dVYUlzWTJHMWZ3UmgxVV8xaHBMSFNWZkZyZFoyU3pfeDFxb1o1YmI4LTBwN01uZ250Y3VzSWxsYWE0dl9YSVhuMmV0eUEtVzgtMzJJbjBsa19ySG5jTzVkRjhaZzJDcDYzWFpzWHRMa3dWaENqQ011dVY4bU9CaUIwemMwWllZandPUkdoQW1ydkZyTUtSbzctNHVSaFVjYmJGaA?oc=5",
 "date": "Mon, 30 Nov 2026 10:02:10 GMT"
+},
+{
+"title": "Germany women suffer surprise defeat to Argentina in World Cup warm-up",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmp5WmdKaVBuRXJLXzQyMlhEd2VRcFNlRkFidS16MkN2eW5ZazQ0RkFUZHZyOU5GWk9NVGFVZ09vYXoyTS1yWUtVZGd6RXkxVTl0d3RKa1VWWnlnemx6ZjJFeEpiSEFDYi16WHRXT2hYOWdfSTB6NjZBTEJpWVN2eGdFdEZiX2dZb3JHdmNPUC1mNFU5b1hF?oc=5",
+"date": "Mon, 30 Nov 2026 02:33:00 GMT"
 }
 ]
 },
 "Ghana": {
-"score": 58,
-"tone": 1.64,
+"score": 64,
+"tone": 2.77,
 "volume": 3,
-"label": "positive",
+"label": "buoyant",
 "headlines": [
 {
 "title": "Ghana wins amputee football world cup",
@@ -507,8 +507,8 @@
 ]
 },
 "Haiti": {
-"score": 61,
-"tone": 2.12,
+"score": 58,
+"tone": 1.67,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -534,7 +534,7 @@
 },
 "Iran": {
 "score": 50,
-"tone": 0.03,
+"tone": -0.08,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -551,16 +551,16 @@
 "date": "Sun, 29 Nov 2026 13:00:00 GMT"
 },
 {
-"title": "Iran Tables & Standings - 2026",
-"domain": "www.goal.com",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZM2s3UkJHX0pkS0QxS2UzSHNhT1ctalI5UDYydU40WnF2aXM5ai1YdVpjTmxlV1ZUcS1VbEltY2xBZG9fbWxORkphYVBQVHpxQng5bHRzWHVVMzVsUWtIYUU5N1RrdEhrRnFYQVpPTFAwbXc?oc=5",
-"date": "Wed, 02 Dec 2026 15:00:00 GMT"
+"title": "Iran discover fate at 2027 FIVB Volleyball World Cup",
+"domain": "www.tehrantimes.com",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDc5N25UV3BXVEsxTXVrcmtnNkJuY3ZVTFJXQ3NTVm1ZdkJ1NFdZMjctazY3c01IZjkxUXBnZVd2LU1jck1ESm5ZY3dORVNVaVRQMUNseGoyT01tT2JoQUxxMU9pMWFfa3hKNG9nb08zaEdJWmRlazV5VzBPajVBMWxPNTlqbUJDTjd4ZDMwSlhWU3owYmhF?oc=5",
+"date": "Fri, 04 Dec 2026 08:17:42 GMT"
 }
 ]
 },
 "Iraq": {
-"score": 54,
-"tone": 0.72,
+"score": 57,
+"tone": 1.32,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -577,16 +577,16 @@
 "date": "Wed, 02 Dec 2026 05:45:11 GMT"
 },
 {
-"title": "Table - Iraq Stars League",
-"domain": "forzafootball.com",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfVFJkR3JGSmx5OVljeW1EZTFTbU9KRmtaOW9WVU5pZndjYm1Wbmp0VXpmdXljNlBWeXE2MlhLSUpqMjR1TXhPZUZMTkh4YWxpbzdHR0dXUmdTVVlKYzFPMzgwVjNlbWZ6NzBfaHZXQk5lOFYtd0hyMENGcU4?oc=5",
-"date": "Mon, 30 Nov 2026 00:00:29 GMT"
+"title": "Group A: Bahrain 1-0 Iraq",
+"domain": "www.the-afc.com",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUVnWllHdlp5ZHBsWUYxR0IzZG1IOXN2ZGlWUHF6MF95bDJrY1dxdGg5Z3lMcUxVWXZpbl9ETTRJRENKUWo5SVRuZFZZdDdrWkFaYnlvQnJRb09JeVplR2M4djBrRjJiRWJZbmY2S2ZnQ0VkdXBZU0JPMW5nSUVaM2tDZEpDdkJVUjBBXzVTd1pybHVidy1GdWplRVRfdw?oc=5",
+"date": "Sun, 22 Nov 2026 11:14:39 GMT"
 }
 ]
 },
 "Ivory Coast": {
 "score": 55,
-"tone": 0.96,
+"tone": 0.92,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -611,8 +611,8 @@
 ]
 },
 "Japan": {
-"score": 53,
-"tone": 0.5,
+"score": 48,
+"tone": -0.38,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -629,10 +629,10 @@
 "date": "Wed, 25 Nov 2026 08:42:09 GMT"
 },
 {
-"title": "U.S. Soccer Introduces The Herlens Cup, Presented By Visa, As Next Chapter Of Shebelieves; 2027 Tournament Will Feature USA, Canada, Japan And Korea Republic",
-"domain": "ussoccer.com",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWlidERzS29vR2FGSGdPVng3b1pIRlRUWHlmYUY5bHNGZWQtcFBHUnBJUFVqbTRpWVdReHRpZVIxRWpheU1TQ3RKeDFXYXpXNUQxaDl6XzNUS2dFeGJNaTJGLWE5N0pqMWc2MUk0WjN1dXBscndqOURJS0lLajM3Zi1SZnFQc2Mxb3Z3eg?oc=5",
-"date": "Mon, 30 Nov 2026 15:10:32 GMT"
+"title": "Japan Test Offers Eagles Crucial World Cup Preview",
+"domain": "www.majorleague.rugby",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTIzYlZjeGNsd3Y3NWk1bGtkZVNTMHEwbEZaUDV5YXlYNks1VnpYcG1DV3hFVEtfNE1tdEtmYVhId3lFbW5CWEx0eElwWUdOX1l6dVBralZqd0dMZG1OLU84bWlMWVdHakV6ME9MM0Z1bzZjbnV0TnhVRU1icWUwUHM4M2tEdzF1TzlwZTlR?oc=5",
+"date": "Sat, 05 Dec 2026 10:40:55 GMT"
 }
 ]
 },
@@ -649,22 +649,22 @@
 "date": "Wed, 02 Dec 2026 17:58:28 GMT"
 },
 {
-"title": "1A-6 football semifinals: Jordan Valley, Elkton move on",
+"title": "1A-6 football final: Jordan Valley wins title in final seconds",
 "domain": "www.osaa.org",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkJpdjJZbGwtVV8tendBWFQxdzZISUhzNXNlR3d1Sml4TklmdTJhcG1zcWRvckdqRW9KOWg5T2UzS0FDb19jQVJLQUUxY0R4TWR0UG8tYS1uSnU2QTdjdXkwd3Z5cDlUdDRJdUFvUG9uME0wdlhvTzR0dkNyMnRTWWtnZTlnc3FfZVVzTGxiOGFORlpQLTVyQlFEM3dJdDBQLVkzMHBXUDFyc2RYeWNn?oc=5",
-"date": "Sun, 22 Nov 2026 06:57:04 GMT"
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTAzeUN5SDFiTGFLSEUzV2lKaUpTWUtnOW5qRTl5N1hwNGZTdjNnZUNKb3dYMmhvN2FwcTVPN0NiNDdCSFFYOFlMSk9Zblo4VDdLdDEtVXJvVFpLZkRoMFRFNTZYREtKanl3c1NQZUYxUy1SaFZRYmQybUl5RDlYQ3dJUjR0RHJ1UHZVSER4T0pFTnlPM2Nrb01faGpnMU1laDJjNDNoazdONkxhOC1USkt2dGpNZw?oc=5",
+"date": "Sun, 29 Nov 2026 05:52:50 GMT"
 },
 {
-"title": "Jordan Burns",
-"domain": "virginiasports.com",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1hodXZPbGhaQ25wS1FlLWVjQkQtY1NENjlBcmpmZkpUTjVLTWtjUFhvM2JMcTgxT3pPQTZSMjNSazVtQ1Z3TmZNT1NGVHdYWFU1M2FSUm5jVGNCLTM0YzM2WFZCU2Nqem1UamIxWGJzUXRVd2ZUUTRKNDU1SlQ4THVWSnJzSXh5V1VMdw?oc=5",
-"date": "Wed, 02 Dec 2026 18:00:32 GMT"
+"title": "Kansas City Chiefs have ‘the Michael Jordan of football’ and have been disrespected, says Andrew Whitworth",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDh3MjhyVDZCM2tzSENmSVgxMzYzODQ0TE1ySE9NV2lIS0xCYU1TeTdlTXNfd1RzMlM4RkxLMG1fbmpDTmZhY2czTUJrM0RZZ3REQk5yUDVWVzN3Z1pfWHh5TU1kbzBEZGd3bUp6TU4wZjdMOXZmS3VJUUtIUUlqMUFzQjVBVFljZ2c?oc=5",
+"date": "Tue, 24 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Mexico": {
-"score": 55,
-"tone": 0.95,
+"score": 57,
+"tone": 1.47,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -681,25 +681,19 @@
 "date": "Sat, 28 Nov 2026 10:00:00 GMT"
 },
 {
-"title": "Mexico Returns to the FIFA Women's World Cup 2027",
-"domain": "www.netflix.com",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFdzOEpDX0t1dUlNNVRqOFFBd2VVRGYyaEJMNU1DWE5BUHNoYURBZmVCYmkyTFllTjc5dGRSbi1PTFdTZU9yazI0Vlp4TXo1b1dKZ0xVR3Z5bUtSLUtaZGhaSkRfZlpXWjF0MVVfeEctYzA5R1lyVHdlU2R5NzBQeFlSRnYzWEt4d1E?oc=5",
-"date": "Sun, 29 Nov 2026 00:22:44 GMT"
+"title": "USA to Take On Mexico in Concacaf W Championship Third-Place Match",
+"domain": "www.ussoccer.com",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjlXbEhveE16WXR2eEhaWUI2U0M5N1ViRGpNY2FFMW5aeHUweExIdHpSRVoxLVZwSm02RGpiYUgwR3ZXdXhfcWZqV1lDVVRkSUp1N0w1LVFnMF9FMmNwN0x0eWhra3MwNElYQ18yVkphMUppcVhPUnhXU25mNmNxSkp6MTRlSkVCRzZSWFNGdHhtTGEyUHBKNTlzR0Q4NmJ0NEpxbEtqeGk0aUZ5Q2ZjM25oVnhyQQ?oc=5",
+"date": "Fri, 04 Dec 2026 21:01:56 GMT"
 }
 ]
 },
 "Morocco": {
-"score": 60,
-"tone": 2.0,
+"score": 61,
+"tone": 2.15,
 "volume": 3,
 "label": "positive",
 "headlines": [
-{
-"title": "Spain thought it had the 2030 World Cup final. Morocco had other plans.",
-"domain": "www.reuters.com",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSElHNEozY1dCNFVyYUc1VWs3VmpramRCZTZMMFdnbGpVLWdCR0J3VUdESTlRNW0tay1DbDhmOE83TnFGbVBaRFFET3ZVQW9OaHJZUVVacjFDcDVTY29SWkdDYTFLeUZGdWxHSVJDTkhRSUtmWXVhRUc4NXg1VGZoTDdqZEEtLWs3TDVQSVZSVjh3VlNwalNuczNGenpEd1RxODB2X1R3STk0Q0k2d0VlM0lfc1BZUQ?oc=5",
-"date": "Wed, 25 Nov 2026 08:00:00 GMT"
-},
 {
 "title": "African rivals fret over Morocco’s growing football dominance",
 "domain": "www.aljazeera.com",
@@ -707,16 +701,22 @@
 "date": "Tue, 24 Nov 2026 16:42:05 GMT"
 },
 {
-"title": "Africa Cup title given back to Senegal after sports court rules against Morocco",
-"domain": "www.npr.org",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CWWRpelpzZmRmUk9SZHJxa1V3WG9uaW5pUWpvaEtpZHFHVjFJaGJ2UFE4MzduUHNJemFJcDBoYzhpUmo1NnBVVGZKOW8tRzY2ZXNRM0V3clBDQWg4VU11cEY3c1BNOHZmVnZoLVBNZWRGNG9OSjRCR0g3bw?oc=5",
-"date": "Wed, 25 Nov 2026 08:00:00 GMT"
+"title": "Threats to pull out of hosting World Cup 2030 have headlined Spain’s general election - The Athletic",
+"domain": "www.nytimes.com",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVNvd09tUlVZbTl5QlV3cHRfTXhKTGtZWHBuMTlydFdvUmljV2NrNHBBRTYzSGV1eG9INEstd3VoeTdzWlM0cFlkSlpYVGloMWwzWFNGcXlGdDZuZ1hjUUFVZV9BYUsxS1daSlNJaFF6Rk0xaGhaVWpSSXNkajl1b0NaT1hkYTE1QVEyend0WnU?oc=5",
+"date": "Sat, 28 Nov 2026 05:28:33 GMT"
+},
+{
+"title": "Brazil beat Morocco 2-0 to reach U17 World Cup quarter-finals",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDlPU1hrUVdydTdBZzlKTTVLUUQ5YzkyeTEyU1lwNlZWdS1YRm5LRC1FQUlNUF9VWmJHclMtc28wS3dCVGlDMjBrMG45N0RSSUI0TnpLX2RCcF9CM21yV2kzRG13ajZDSVRfa3A4cWc4dDJtQ3A0VzBXb2NTZUlJaTBvS3JkbnJyNUF6bHZiMlI?oc=5",
+"date": "Thu, 03 Dec 2026 17:03:00 GMT"
 }
 ]
 },
 "Netherlands": {
-"score": 58,
-"tone": 1.6,
+"score": 57,
+"tone": 1.32,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -727,10 +727,10 @@
 "date": "Tue, 01 Dec 2026 19:35:00 GMT"
 },
 {
-"title": "England and Netherlands close in on Women's World Cup qualification. Italy and Ireland also win - ABC News",
-"domain": "abcnews.com",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVNicWZ6RnJSTnljVGtJVjhZWDJjY2ktYjFQcDdKeWNXaE9zZnVlQjdpclJQUHo1V2ZzVExXdjVlcUdrQUx3bVUtNFVYd0l1UV9KcXkwZ25QSlBlVDc2b3pTNVdQcFRQZ2lLbHZHQ0RITlRYZzB3Z0xmTm1HUkhTTXhHS2VkY3pQa2c4SlFLM1hzU1Z2RHNYNW9rdnJPZ1BfbC1wc1dhWlZFT285ZFHSAbMBQVVfeXFMTjFCUEprRDRwNVU2RG1leEFlakdjTzNIZTdvZzZnVnhtVm5GMjdZLTNRaTZRUWRnZ044UHYxT0haLVJXYUNhU2xYeUQ1bHdQd0ZNbUU0czJKR2xCZnpqTGp4RkVQeFIxZjFxN2pvZTQwSmJIOGxXMFQ4OTlMdkVGTnBHd2tHNlZUS054VUNuZk0tYUtVSHhMWVc2aWJGY2lndmpZbmJaQVVmTVc2X0NUd3g5UmM?oc=5",
-"date": "Tue, 01 Dec 2026 21:45:02 GMT"
+"title": "England and Netherlands close in on Women’s World Cup qualification. Italy and Ireland also win",
+"domain": "fox5sandiego.com",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOEtScmhRRE1QYzlsNXRYTmRnZ1Y4cEpoOGllMFZwTnIwRWgtdDVaSkIzd21LMDM3akl2VVNfcjBXMFFtVkhaczFLa3hCZWozSDVtenJRRGZrUmlVSXZaSTlOblZWSDFINXE1bV95Wm5NeEcxbUZmQ0dZNVlPMzRYcU95ZGRQY3h0VzU1Yk5EQy1tenBPV1RqdXVNOGFlZThnMV9ndDlXUDVIbjZGek5remEyb19XY1hhTXJaRzZiSm1Bb2FiZDczdHZfWHpFNWxUVW5WVURn0gHbAUFVX3lxTE9uXzBkdkxiTjVjak83c2s1TGdKRWFYQjJmSTVYVXAzRERndzNOcFRHTlM3N3E3bEQ4ZjlqaVczQ1FxWm5rSjZheW1tOHlPaGlUQ09vSU9iend0VXg0U0lNRlhGdFdqWmFZT29aYjRTRE0wemZnV3hpYnV1cERJUjJTTVZCUk96WGVyRlNLMm8tYjhxT1hKTEU2TUowcHJPdHh4dE8wSWh2VnFOZFQyeGNWZFNLMlBiSHo2dTFOSWVuT2dLZ2pMSnBMbkJXcW5OWVdYTTF3ZzY3elhrVQ?oc=5",
+"date": "Tue, 01 Dec 2026 21:49:25 GMT"
 },
 {
 "title": "Israel National Basketball Team defeats Netherlands in FIBA World Cup qualifying",
@@ -741,11 +741,17 @@
 ]
 },
 "New Zealand": {
-"score": 57,
-"tone": 1.41,
+"score": 52,
+"tone": 0.32,
 "volume": 3,
-"label": "positive",
+"label": "neutral",
 "headlines": [
+{
+"title": "A Semester in Auckland: Spotlight On New Zealand’s Sports Scene",
+"domain": "oberlinreview.org",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3hpR3E3YVRPX3R2dk90Tm43NEJoU19ZT1JiSEQtS1VNU2FZLVhUOUpfTjRMQkVFTDkweS1WdzhfWnlRLXpQWHU1d2pSelM4aXMtaGlycmlQeUViQlFGcG9rQWE2bThjMVUxZzhVSDhRYnNVVkxUY0FIU0VFbFN3WlYtNUNHMHBYbFd5cnNlX3VRejlFVkhWQkVtZk1MdEJhT09N?oc=5",
+"date": "Fri, 04 Dec 2026 22:07:28 GMT"
+},
 {
 "title": "England beat New Zealand by record margin in Nations Championship",
 "domain": "www.nytimes.com",
@@ -757,18 +763,12 @@
 "domain": "www.dazn.com",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVhzNWU4QWFpLUxKVG9yYzE1THNSeTdYcXNtNkRiRlBoNldiTE5TclVzWjZOZ3hGY1ZhX0prVkppdjNDemNiWjVPalV3UTRGY1A5SWRpZGdSSGQwejE2dmNiMS1RYi1BUW8xOE9tRXo0NE0yZTlFV01MZjh0RzdGVnN6LV9CTXJfV0trQlVR?oc=5",
 "date": "Fri, 27 Nov 2026 09:18:40 GMT"
-},
-{
-"title": "Five goal first half ends New Zealand’s World Cup",
-"domain": "www.oceaniafootball.com",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3BEVlJnU3hfMVh1cXlGRG1BZExHenhQM0tGTWUwU1VHVk5ncUIxRlVfVmoyQ2JqZ2J2cXZyOHVjdVhNOG85bE9ySEc1enJMQ2hJaTM4VjZsYnVyNC1Fa08xSTJGTzZkTVJtOHVXeEo3NVhqR3RZTzVnZmF0RHJxbVQtYzVkZF9w?oc=5",
-"date": "Thu, 26 Nov 2026 18:24:07 GMT"
 }
 ]
 },
 "Norway": {
-"score": 49,
-"tone": -0.18,
+"score": 52,
+"tone": 0.31,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -776,39 +776,39 @@
 "title": "What to know about Erling Haaland, the Norwegian World Cup star finding viral fame off the field - ABC News",
 "domain": "abcnews.com",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkVkZW56VkUyRW5LU2ZWZnlDMVBfb1FVZ2NBbDF0a0RZQUttbkhTbTFVbkxOSzE4M0pjRHJjd1piR2xIODFNTWdmZkJhOENWTkpGWDlZSWVfd013cjIwZG9CelE1TzhVeFdUX3dUaUFIanlONlZ1QjNqcWVxY0V2UWdWYjNmNkVORDY0N21rSndtYjQ1TzMzMUI3LTF4ZUhOSjVPb3BGY9IBrAFBVV95cUxNZFRWMHVLWGFtcXk5R0owbHNxWEQxRGNJa28tckhnVzVvTlRZT0ZFbDR1UldTT2g5ejNGdE0tZndVdEV0Ni04ZDBNQlpDRTVPWVFZVjJtVmZPTjdoRHhEQVRiQjFDRkExYlpXc3psbE9hR0tEdnlOMzA5MEVybnZjVVc5UHZuLTlCZzZKM2xRYzVnZ3JhRjYzYnBLby0zR2VTZ3gtMjhmQmlpQURS?oc=5",
-"date": "Thu, 03 Dec 2026 05:48:37 GMT"
+"date": "Fri, 04 Dec 2026 14:47:59 GMT"
 },
 {
 "title": "Erling Haaland",
 "domain": "www.britannica.com",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44VVctR3ZXTmpzX3d1S2o4Q1B5a2ZjTmlOU0JTamRtdTBaM242U0xWWWd4QTZ0RXdkd1JIdXplaFRXZ3l4LS1oeVRxSnJlY01xVWFJMjRuZ2N2dUFhNFVudA?oc=5",
-"date": "Fri, 04 Dec 2026 13:24:57 GMT"
+"date": "Sat, 05 Dec 2026 09:28:14 GMT"
 },
 {
-"title": "The history of the Women’s World Cup final – 1995: Riise's Norway triumph over Germany",
-"domain": "sports.yahoo.com",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcVViZFpPOTFzSGJTYkg0Vm03MGgxMkx0M0lRT0M4cll2N1VqRFlCYnpCOWNBdHRuS3cxejV3SVlqNVhZRndpQTdXcVU0dF9oc3N0Y3JIX3AtMERzTjMzODRpMm51NVJoOWpXM2Vybmh2bUNfSU0yYTNWSEJwUk93VkYyYWY?oc=5",
-"date": "Sat, 21 Nov 2026 08:00:00 GMT"
+"title": "The history of the Women’s World Cup final – 1995: Riise’s Norway triumph over Germany",
+"domain": "www.nytimes.com",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSnV4RDlLNTQtcHBNM3hVNjhTZTl0WGRhemRpdXhaMG8td3FQN1JhSDNPUjRoUUFBa1JUUjJWNHdNMk9oV2JLcGlOQzFZam9lbTZpOFFhVDBlcE5pelJfUVI3dnlCMjNoZWFUU1ZoZHNSejl2Y0luN1p1ZHhBYm1LdC1Td0x1OFBJZFlhSHNTWWl2Yk8yRHNtaExrOA?oc=5",
+"date": "Sun, 22 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Panama": {
 "score": 61,
-"tone": 2.21,
+"tone": 2.29,
 "volume": 3,
 "label": "positive",
 "headlines": [
-{
-"title": "Haiti routs Panama 6-0 to keep 2027 Women’s World Cup hopes alive",
-"domain": "haitiantimes.com",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95d0U5a2hVVGg2MnEyMTFrOGpNMmVUOHdobTB3SkUxbENLdjYwVVlXS1NjUHNTU0IyUjBuUEpFU1lDbWE5Y0JPNDlIZ3FNaFN0dmwxN004MzVmblk2bmYxOFV5N01JUjk3S0dBZmc0bVU0NUhXS1lzQi1GUkNsdw?oc=5",
-"date": "Thu, 03 Dec 2026 13:23:16 GMT"
-},
 {
 "title": "Haiti, Panama bow out of 2026 U-17 World Cup",
 "domain": "www.concacaf.com",
 "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcThoVzVVeWdmR0lwOUtJNVM4TDUwTkN5NkMtamprOGRfamRtandaeXVxVGttVXF6bnp4Y3k2c3N4VGZTVVBQbEl5V2UySWhNTEpnUWh1c0JkZzQ2QzZPdE1XLUVic1ZsWlZXX1pxZnhTX0NpNHZwbEQtYlNqMWducTdTZWNkUkFIYzI0RDZqVVF1a21palNNWlV2Qkd1MXVjLVV3blAzUGtCZw?oc=5",
 "date": "Thu, 26 Nov 2026 15:01:58 GMT"
+},
+{
+"title": "Haiti routs Panama 6-0 to keep 2027 Women’s World Cup hopes alive",
+"domain": "haitiantimes.com",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95d0U5a2hVVGg2MnEyMTFrOGpNMmVUOHdobTB3SkUxbENLdjYwVVlXS1NjUHNTU0IyUjBuUEpFU1lDbWE5Y0JPNDlIZ3FNaFN0dmwxN004MzVmblk2bmYxOFV5N01JUjk3S0dBZmc0bVU0NUhXS1lzQi1GUkNsdw?oc=5",
+"date": "Thu, 03 Dec 2026 13:23:16 GMT"
 },
 {
 "title": "Canada, Mexico qualify for 2027 World Cup with wins in the Concacaf W Championship quarters - The Athletic",
@@ -819,34 +819,34 @@
 ]
 },
 "Paraguay": {
-"score": 52,
-"tone": 0.43,
+"score": 55,
+"tone": 0.96,
 "volume": 3,
-"label": "neutral",
+"label": "positive",
 "headlines": [
 {
 "title": "USMNT wins opening World Cup match against Paraguay 4-1 - ABC News",
 "domain": "abcnews.com",
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEFoRlRNSHZwMU11dDhhUnk3eHk0RmZ1emVOQWFFVFo0Q3lHNmwwMENVWEdscEQ4Qk5IQmdsUnZNNGYzT3FtUW1BbWc3XzNsVXJMR2EtZzZsTkk5TDR1dm8tOUlWMkxyWUtIQ1Bwc096QU9XT0tWd0huTUxFM1hZQmpaTFdwUHZD0gGOAUFVX3lxTE5jQUw2Z2xXWGFnRHpWckZ1dy1FRTQ2bzlDajhoVE1NdC1IWlRDdklOajZ0b2swOEppVk53d1VUQzlVXzNmOHliNS1MRHBaR0dIWF9vX1BZeVA4NHB1SHpTaWtWY2F4aHFpT0UxenRGeDRKalVSYjgwYTFoRHRlMU1JUUlVQ0hraV9vbmxHb0E?oc=5",
-"date": "Thu, 03 Dec 2026 03:42:33 GMT"
+"date": "Sat, 05 Dec 2026 11:19:36 GMT"
+},
+{
+"title": "Historic Night In Morocco As Paraguay Lift Short-Stature World Cup For The First Time",
+"domain": "asunciontimes.com",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbnFESUdHeTJ1UGdManAwMVBUTzRiOFFoaWxnckt1Y1VMdFMwYzdrV0V3dHpRbXdUWVdqVjEtSDNjZTlScmdZTFc2VTM0N3pGQXRSTWFGaDVTYWhDUS1NMDJmUzc0Q2l1RXNRLXNvNDBycWh0aTB2MXJwcnh3X19xRUVTTHpaZkxBYk1kTFlqSUE4cjA3R3RuUHM4U0pIdm9lcFlMczFZOUZEdnA4OGpqLVB0SWpFVG80Zm5OSW1RRi1EOHpyODNGaWJVcnJOSklhV01vRg?oc=5",
+"date": "Mon, 30 Nov 2026 09:52:00 GMT"
 },
 {
 "title": "From farming in Paraguay to becoming the Premier League’s breakout star, meet Diego Gómez",
-"domain": "sports.yahoo.com",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2Jac0w2UW4wRzU4WDluZHJ5cTg0VkdrUlY5TGxiMFNHZXE4V3NvOUNZVUhRSHZTVEZiN1VHNmtzLUU2TllBRVo5U05QOEZoVElRY2RwVXlydW9QbG5LWWNFdDljQ3ZyR2ZDVzVYbmN3NlY0WDVyU1Jmcmd4anExUzRWU083M2pMRl9hWDlrb1pBdHhoUEdXSElkWVo?oc=5",
+"domain": "www.cnn.com",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUll2RFZod3psZXhyR0tvUHNKMFV5MDl6djRGSDlLRWs5YzVzdDEzeDgxaW11U1BELXNNeUt4MEEzX0JMd29oWHZzRUhFTmZPRktfNmlBam9OcWNZeGRFdHprb2F3a2xrZnNiMjQtWnhLSWQ3aUZUd2RHaWtOdw?oc=5",
 "date": "Fri, 04 Dec 2026 12:00:15 GMT"
-},
-{
-"title": "Paraguay beat Morocco 7-2 to win 2026 low-stature football World Cup; Argentina third",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4ydDR3d1h5dkR0cDIyOGhYdnZhYm5Lbmh1OEFPZDBHX0k0ZG5oRy14aHdsTWd0bjlLS2hzSlo4SEt0LVVKWG9HS0FUbXMzd2s?oc=5",
-"date": "Mon, 30 Nov 2026 09:34:00 GMT"
 }
 ]
 },
 "Portugal": {
-"score": 56,
-"tone": 1.18,
+"score": 57,
+"tone": 1.4,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -863,16 +863,16 @@
 "date": "Wed, 25 Nov 2026 08:00:00 GMT"
 },
 {
-"title": "Portugal’s Maria Caetano and Hit Plus Claim Victory in Madrid World Cup Grand Prix - Dressage-News",
-"domain": "dressage-news.com",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ01na2Vpc1lWb2ZOaldEUUF4RTAtLUNqRThkcGNyNmp0VENHM3hyVjg1UkJfODhpOFp6U1B2NER5UHVxNUFpR0ZvejJRVFhscWZfWExwM3VSZUh3VlRsZmhEMzV5VW82V2lwWEdVTHFWYVg1RHZZcGM0aUxtN1RpQ2pxMTd5ZV9fOXR0aG11eDAyai1UbG93UEo3MmdTYXlwREZNd19UM05hM0g3Mi1oLS1rTTJ2bjJqc0E0?oc=5",
-"date": "Fri, 27 Nov 2026 17:11:06 GMT"
+"title": "FIFA World Cup 2026 - Round of 16 - Portugal v Spain",
+"domain": "www.reutersconnect.com",
+"url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMnRXb0toVU1SclU2SFo5QnhreDA4d1BUZE9jQVZ5S0xPbjJGd3dDTEcwTmk1UzhQbTRSM3pWdFpLa2tiZVR2Z1FmUnJQbWoxZEYxekktVExCZkRkQ2NpV1ZGTFVIVmdtSzkwQkdhSTVrY0RuZWV5bVBKYWtoWXBiMllyTkRMbHZYNjlYU3pSYjNWQ2NwYUpid3FUYVh1YmduSkZ0dTVsbEk5NWNHclBYLVp3eDZTZXVxSnVCMTMySVhVY1F3T1Z0VUctaVZZeDAtckhCZXptU01Ic3pzR2h2TkRfQzRoWHZZV1JaandFbDdvLUZHa0dFMks2VlBMYmdTQTBtYWRsMkRkb0ZybjVHNnZ3MmVtZUtLSUZKbnd6VTN0TmU4WHFMNW1EUXRKUkdKMTRGblJZUDl5cURCMlhJ?oc=5",
+"date": "Tue, 01 Dec 2026 04:52:52 GMT"
 }
 ]
 },
 "Qatar": {
-"score": 58,
-"tone": 1.69,
+"score": 57,
+"tone": 1.46,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -889,30 +889,30 @@
 "date": "Mon, 30 Nov 2026 14:46:25 GMT"
 },
 {
-"title": "Spain basketball beats Montenegro and Greece, nears Qatar World Cup as violin gesture unites team",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54X1ZEQ1hFTWxERG0xS1I4Z01VUFVWdWNsUjd3SkVMbndGTjFQU0I3TURiY01TRmx5NDRJOWVtRDlBWTE4cGdBQTN1WWYtQUU?oc=5",
-"date": "Thu, 03 Dec 2026 12:38:00 GMT"
+"title": "Manchester City Scouts Travel to Under-17 World Cup in Qatar for Bayer Leverkusen and Inter Milan Starlets",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVMzdjREeEt5Z203WlNYQlh0UExiZmZOSjR5V1F3UjA4QzBaNGxLaThmNVJpUzAyUWpGTG5vS2plUEZfNmFXNVZ2cDE1VDVGV19hTkZ5ZHpGa1UtbElVOTQ2OXhQa2p5SXl0U2htUFozZkRBRXU4bWJGallKR3ZTaGdOZFJCVThtd1F2R092dy1GRDJ4WmxFcW9GZERzQXg2?oc=5",
+"date": "Tue, 01 Dec 2026 16:45:19 GMT"
 }
 ]
 },
 "Saudi Arabia": {
-"score": 52,
-"tone": 0.43,
+"score": 56,
+"tone": 1.1,
 "volume": 3,
-"label": "neutral",
+"label": "positive",
 "headlines": [
+{
+"title": "Belgium 2-0 Saudi Arabia (Nov 30, 2026) Final Score",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdkdoV2JCbzlkLTlKS3YzQlVRQ0F0bGlhZVIzRkd4QWRRY19Ia2FuSzBIeDR4LWlVUzlIeWtyeXVBRWQ5Z3BmSTcxZENNR0s4Nm5sNHZIZDBUa2hfTEJrZFFtS1ZBbGpwMWExbXl5UUp4bTZsTGtWS0VQVkVzOUd4TEwyQzRZdnBM?oc=5",
+"date": "Mon, 30 Nov 2026 08:00:00 GMT"
+},
 {
 "title": "Can a Smartphone Spot Saudi Arabia’s Next Football World Cup Star?",
 "domain": "www.wired.me",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWUlfY1ROXy0tYXdXWmFldGVkZk9oWVNCeWdPMVcxMHlTTG10SWJwamUybmQ3VHFCTTVlaXJNOEYwNHBibGRfem01alpiVXVuci1sdWE5eTNpTjZKWmJHUkNGaF8zVU41Qkd0NmVMb0xiZFlfMXY4cWxCLXZ3OGpwdFRQTThPM3U2dUdrVy1rVkowWFhnM1E?oc=5",
 "date": "Wed, 02 Dec 2026 05:13:42 GMT"
-},
-{
-"title": "France U17 vs Saudi Arabia U17: FIFA U17 World Cup stats & head-to-head",
-"domain": "www.bbc.com",
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RNGRITklmVEhZQXowUVlEWVVQSDJ2aTRMclBDcC1nbklCbTdWQVVEWkxBOUpOYW1aTDNFaWZXNTlmVEFLTHdvczl5TGx2ek02bTVjY1RvYnBub0JSQmk1VUR3VQ?oc=5",
-"date": "Sun, 22 Nov 2026 08:00:00 GMT"
 },
 {
 "title": "Saudi Arabia beat France at FIFA U-17 World Cup",
@@ -923,17 +923,11 @@
 ]
 },
 "Scotland": {
-"score": 53,
-"tone": 0.52,
+"score": 45,
+"tone": -0.96,
 "volume": 3,
-"label": "neutral",
+"label": "strained",
 "headlines": [
-{
-"title": "Scotland High School (Laurinburg, NC) Football",
-"domain": "www.maxpreps.com",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52T3MwTFFTYTBYWVBDekRfUGV0NUxSVXdFSjN3SFI0N2lzVlY3MVBFa25VeThSdlVPc0ZvdWtaZTJ0LUw1ZVZoRTlyUXAyZ1dId29ldjdjY2hCRHA1TXF3cV8xUkUxN0owQ0p4V015ZWU?oc=5",
-"date": "Sat, 21 Nov 2026 08:00:00 GMT"
-},
 {
 "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
 "domain": "www.theguardian.com",
@@ -941,24 +935,30 @@
 "date": "Wed, 02 Dec 2026 16:07:00 GMT"
 },
 {
-"title": "World Cup 2035 so positive for Scotland - Grimshaw",
+"title": "Watch: Scotland lose 2-0 to Sweden in World Cup play-off",
 "domain": "sports.yahoo.com",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWZMOFFOVXRCSlZHZld0Z2xWajQybHFKUk1YeGtFOXlXaFNFYkxNc1NFWm1BeldEczV4SnNlZWprclBKTExGMWpJOTFLdmRvdTVUem0xbWQyakNPeW4xRzlxa1BnY2xEQ2lfQUlRQ2xydHZXVmNnbnNKeHJXLWdRajJjblM3UTlKakNpWVpOX0JJSHdRRXcxQTllUEJrVUZNcjU2NExhckNSUEE?oc=5",
-"date": "Wed, 25 Nov 2026 10:10:48 GMT"
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHpTUTJGUjZKb0hMUG5OTFBFRThWYkNXZGRoTzhXMUp1dHdrZ3QyT1IwNVNFbW9sTjNBWUNkcTRKeGE3WGlSbDFfdGRreUJyZkxXdWFrcUViVWt6c2FjMk5HS2dfTGhiMGNmcGx5ekN6RE9rQTdZaTVCb09veDFUcktlM29hMENzRHBzOUJEU3BLV1JhR25FOTFxOEtjR1dSYlFYa2Nmc1dfMzQ?oc=5",
+"date": "Tue, 01 Dec 2026 21:05:26 GMT"
+},
+{
+"title": "Mel Andreatta discusses Scotland's World Cup play-off with Sweden",
+"domain": "m.dongqiudi.com",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQjZPM0ZiRnpPZ2FOTThTY1IzMDJadjhvNVFYY1dINUh2N1dsMUxJNUlsUWx5YkVpY3dGMDFtT2VKLWhIaUExSTVDZVdqeU5kckE?oc=5",
+"date": "Sun, 22 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Senegal": {
-"score": 59,
-"tone": 1.78,
+"score": 62,
+"tone": 2.41,
 "volume": 3,
-"label": "positive",
+"label": "buoyant",
 "headlines": [
 {
-"title": "Senegal’s AFCON title restored after winning CAS appeal against Morocco, CAF",
-"domain": "www.nytimes.com",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0EtNWhLM1BFYmVfa0daNDBtekgyc3R2SzdqYXQzU21Qa0JRczBHZS1Td0pzR1pfWUhhMkh2dEkzeDdSOXMtUVhUaHZ4bk1nNHlqOEd0NVpCVC12VXlCQk1aXzRzWHQxNnFGTEdHeVBPbERPQlN1dGFSU0w2SEgtY1V1UC1rdW1vSW5JeXFB?oc=5",
-"date": "Tue, 24 Nov 2026 08:00:00 GMT"
+"title": "Australia 0-2 Senegal (Dec 1, 2026) Final Score",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0E3d0RhZWl3U3Fzckx1a3ktQlRXMHhOeWo1VXZSVGxkdERDZ3l5X2xQQW0zdUNBYk1qREZOeE4zd1JLQnFjUGlXSkM2NFJXaWg1VXV6UzY2dzI2eExOeHc2WEVMUXFlUUdoNVJwNWptTnFMMFhReTZsMGd3UGhFZV91N0g?oc=5",
+"date": "Tue, 01 Dec 2026 08:16:42 GMT"
 },
 {
 "title": "Senegal reinstated as 2025 Africa Cup of Nations winners over Morocco",
@@ -967,25 +967,19 @@
 "date": "Tue, 24 Nov 2026 08:00:00 GMT"
 },
 {
-"title": "Senegal reinstated as Africa Cup of Nations winners over Morocco by CAS ruling",
-"domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdW5uQ3ZsZHZHcGxDbkoxZUdFSVZwUVRPRnNNSVFRMGhabXotZ2J4aWN5NlpELU1kMU5hdlF1bmNjYXg2dHJOa2FTb0RvaERWVzZ1Z0VHZDRYN2JYV2cwNU9oYUZzd2xCQ2FlMkQtcVpDQTRLZkJybjlFNVhhbWpCRjA0RFJWSExSSWtSTTZaZw?oc=5",
+"title": "Senegal reclaim Africa Cup of Nations title after 11-month legal fight",
+"domain": "www.rfi.fr",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEhtTlloY2pmcklMZ0cyREx0dWR3Y0NTUUJyVjNLWG1kcnFEb1NFOEwtTmpBR1VZZ2NyWlhOeHkwQTRaZ040TlMzWExjZlc4bk1MSjYtSEtRemRhT3pESmh3OHBFaFJvdHktRTRib0c5c0hrZ0x3RmNwdkxHRzBOMHhWajNEUE9iWFFVWGNlNzlGSDg2eFdPYQ?oc=5",
 "date": "Tue, 24 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "South Africa": {
-"score": 55,
-"tone": 0.98,
+"score": 58,
+"tone": 1.57,
 "volume": 3,
 "label": "positive",
 "headlines": [
-{
-"title": "FIFA Women's World Cup qualifier - Chinese Taipei vs. South Africa as it happened",
-"domain": "africa.espn.com",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGFiaEtoLS01dVNfcnZrS29FTlc0SjgtM0E0RzRYRkpQZkQtY08tZWhVNUt4MHpMai04RzBZaFVrdmNxNVJiZHhIUGM4NXhJUGUzU0EybFhReGFBbWZhWWlHTDE0bkVtUnVKX3kzVDdCSTFNd1VXT0JyeU5XYXJUTEs3N1ZCQmIxbEk3dlBYQ3ZQSUVkeTVzbk53dUgxcUlJZGRKSGVDSGc2b185RmNwbGVJNVJHUXk3TlBV?oc=5",
-"date": "Sat, 28 Nov 2026 13:11:28 GMT"
-},
 {
 "title": "Watch South Africa vs. Ecuador Live Stream Online | DAZN US",
 "domain": "www.dazn.com",
@@ -997,12 +991,18 @@
 "domain": "sports.yahoo.com",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTJEWGljejRjWjBhRkpCdGpkczFnNnA0VW1Nc1NzcGxDUTVOU0ZkYVhuQV9GcHpLenQ4Q2RiUTZaMDJSMnJhMnhVel9EdHhGSWpfRGdQYVBBS24xQmZROHVxc1VzYVVCZTVicVkxdldMSXBOaDNxNFlGM1BfVHdkem9fbkFwaHpSZmF3ZjRTNng?oc=5",
 "date": "Sun, 29 Nov 2026 20:48:30 GMT"
+},
+{
+"title": "France win Nations Championship after thrilling 40-34 victory over South Africa - The Athletic",
+"domain": "www.nytimes.com",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTF5M3RReTVFTmVCSnFXejFUSmxDNnlnQW9QRlZBVVNGb2NMNUFqMU1lY1lKY1lHQzduQXdNQVF1MFdjcjhXSmFwTk1TY3FWUS1jY1ZoVFBlNDdNNGZZV19wcTJuRUVuV3laMUpHMUN4QUNWaUREeFJJY243VzF1ZnBzYmN4VDBRWGdOQTFEdkltYmZnUE5NaGpodkFOUQ?oc=5",
+"date": "Sun, 29 Nov 2026 19:47:11 GMT"
 }
 ]
 },
 "South Korea": {
-"score": 48,
-"tone": -0.39,
+"score": 47,
+"tone": -0.66,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -1013,22 +1013,22 @@
 "date": "Mon, 30 Nov 2026 15:06:02 GMT"
 },
 {
+"title": "Korea Republic’s fast start sinks New Caledonia at FIFA U-17 World Cup™",
+"domain": "www.oceaniafootball.com",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcmJYT1BVYW5lQ3otWmhycXZfUjQ1MWdwMHlBdGlXcmFVajBKNHdxYTNjQ3pvUl8wM0VqdzY4YllBTmc1c29lM1FORXhpTGN2VS1oSnU5MlR4VGVNTXZNM0tBcDFQLXU5U3VwUUpmYnROYjc0WEhvRk5RTkNCcHJjYVNjQ2hWOXMzTThYbTRwS2NES0xhM0JOVmMzZXUzUmRKVGZzRA?oc=5",
+"date": "Mon, 23 Nov 2026 08:00:00 GMT"
+},
+{
 "title": "USWNT to host Canada, Japan, South Korea in rebranded HerLENS Cup",
 "domain": "www.espn.com",
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakxYYVVGYS0zOUIwQnAyb0lnUk1fd3ZoVjZlQVphVmZFU0RDMUp1U0tMUEV2WnJMS1V5S0tuYmVsUWNTNHFuUUNJQklyNGdWQ2xDTlNvb0p5b2NDUUlPX2NMdk51dFpoTFEwd0ViNVRiZGtzQVphNS1WMVFwclVpUnhYc05pQklFeFlXZUE5b2E0WVdQUzlxakI1d012WUxFUmZsTEtUTmU?oc=5",
 "date": "Mon, 30 Nov 2026 15:58:00 GMT"
-},
-{
-"title": "U.S. Soccer Introduces The Herlens Cup, Presented By Visa, As Next Chapter Of Shebelieves; 2027 Tournament Will Feature USA, Canada, Japan And Korea Republic",
-"domain": "ussoccer.com",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWlidERzS29vR2FGSGdPVng3b1pIRlRUWHlmYUY5bHNGZWQtcFBHUnBJUFVqbTRpWVdReHRpZVIxRWpheU1TQ3RKeDFXYXpXNUQxaDl6XzNUS2dFeGJNaTJGLWE5N0pqMWc2MUk0WjN1dXBscndqOURJS0lLajM3Zi1SZnFQc2Mxb3Z3eg?oc=5",
-"date": "Mon, 30 Nov 2026 15:10:32 GMT"
 }
 ]
 },
 "Spain": {
 "score": 51,
-"tone": 0.14,
+"tone": 0.1,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -1039,22 +1039,22 @@
 "date": "Sat, 28 Nov 2026 05:28:33 GMT"
 },
 {
-"title": "Spain thought it had the 2030 World Cup final. Morocco had other plans.",
-"domain": "www.reuters.com",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSElHNEozY1dCNFVyYUc1VWs3VmpramRCZTZMMFdnbGpVLWdCR0J3VUdESTlRNW0tay1DbDhmOE83TnFGbVBaRFFET3ZVQW9OaHJZUVVacjFDcDVTY29SWkdDYTFLeUZGdWxHSVJDTkhRSUtmWXVhRUc4NXg1VGZoTDdqZEEtLWs3TDVQSVZSVjh3VlNwalNuczNGenpEd1RxODB2X1R3STk0Q0k2d0VlM0lfc1BZUQ?oc=5",
-"date": "Wed, 25 Nov 2026 08:00:00 GMT"
-},
-{
 "title": "Barça's teen star sends Spain into U17 World Cup grudge tie with Argentina",
 "domain": "www.espn.com",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTBGUm84Y2F1MWdoVHRraXpYSUxhSUxmYUhoZFdidmVwSzJRNzdJdUR1OEZiRmVCczE2ekhDZnk3aDRBVkFGYUNkLVhZVHd4TW8zVFQ4bGhyVjNCZzhCUzJDYS1zMzFHMlpTeEl0ZVJQb2NSWjZZN20wejFCWXpMRURjQ0dIek05WFNTYTBoQXJyXy1qRFNGOWtDOHNSZw?oc=5",
 "date": "Fri, 04 Dec 2026 11:21:00 GMT"
+},
+{
+"title": "Spain thought it had the 2030 World Cup final. Morocco had other plans.",
+"domain": "www.reuters.com",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSElHNEozY1dCNFVyYUc1VWs3VmpramRCZTZMMFdnbGpVLWdCR0J3VUdESTlRNW0tay1DbDhmOE83TnFGbVBaRFFET3ZVQW9OaHJZUVVacjFDcDVTY29SWkdDYTFLeUZGdWxHSVJDTkhRSUtmWXVhRUc4NXg1VGZoTDdqZEEtLWs3TDVQSVZSVjh3VlNwalNuczNGenpEd1RxODB2X1R3STk0Q0k2d0VlM0lfc1BZUQ?oc=5",
+"date": "Wed, 25 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Sweden": {
-"score": 57,
-"tone": 1.46,
+"score": 55,
+"tone": 0.93,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -1079,34 +1079,34 @@
 ]
 },
 "Switzerland": {
-"score": 53,
-"tone": 0.67,
+"score": 54,
+"tone": 0.85,
 "volume": 3,
-"label": "neutral",
+"label": "positive",
 "headlines": [
 {
-"title": "Austria women face Switzerland in World Cup play-off without a star player",
+"title": "Switzerland host Austria in World Cup playoff first leg in Bern",
 "domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KUVBxYnRmcFlreW91LTFiT1RvbnZrT0ZzNTR3QTZlRS1rcUEyN1JEclZWNExHNWNfaHJwTmc3U282bTMxbmdOVXp5RERfdWc?oc=5",
-"date": "Sun, 29 Nov 2026 13:36:00 GMT"
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lQ2lXaG9CSy1zTW9JdTFCT2VaZ0lvX0ZZdERrRGN5VEx0cE9nLWI3dl91WDRmdk5CanpyQVZrTGNJbmFiZzU0SzZMUWJHOTQ?oc=5",
+"date": "Tue, 01 Dec 2026 11:51:00 GMT"
 },
 {
-"title": "FIFA World Cup | Memorable Moments, Football, Soccer, History, 2026, Schedule, Winners, Awards, & Facts",
-"domain": "www.britannica.com",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lSXpoQ1dpZXJOZ0haOF8tcElFV0E0bDlCVHJORHc3NFNCSDRzejEtNFN5VHU3NWo1QXZHeVZwampxYm14Z3JkYzVUZW5YY2N3M21hbmgtd21jZzlyOGFYU1Vn?oc=5",
-"date": "Wed, 02 Dec 2026 08:00:00 GMT"
+"title": "Odi’s Back — Switzerland’s Marco Odermatt Dominates Downhill World Cup at Beaver Creek, CO",
+"domain": "snowbrains.com",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMG5JNTUzc2dFQWJ3anNxVV9BQXhZVENHSkVVYlo3MlFhMkV1NXVWZXB6UjM0OE9TaWJZR3JyMGE5czRfNmJwOWQxc2pXQ3pTaFQ4UTdTajlVWkNMcUJNZm1ZaDcxLWNERlpfOEVvQzg2QUJpSVBRWFQwa1d2cWJDZlVxWXBiZU5pWjEw?oc=5",
+"date": "Fri, 04 Dec 2026 20:49:44 GMT"
 },
 {
-"title": "Switzerland's Rast just too fast as she claims World Cup slalom win at Killington",
-"domain": "www.cbc.ca",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeXdlbmdDQzFFNzNRX2RrRFhjaGN4U3hQZXpCWmVzcGg1eTNLT3JzM0pERUhzdXZtb0IzYUU3cDJqa3VtcERLRWZmdm1zQnA4Q045Ry1uaW5fZw?oc=5",
-"date": "Sun, 29 Nov 2026 20:14:12 GMT"
+"title": "Swiss racer Marco Odermatt wins the World Cup downhill opener, edging Marco Schwarz of Austria",
+"domain": "www.bozemandailychronicle.com",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWkd4NmI0ZWdWZ0MxU2lzVE1QYVRQczZtQnF5VlNIVXRoSVlNLVNEYVhEVm5vNEc5Z0FJNGtMYlJza1dvWVE3UnJfRGNVMkpkeEZYTnNXNXlVYjJkdjlMSlFjUHRrT3lPQ25wRWgxMEd1dlFRb2pnTHJ2ZTJoRG9MSnFSOE5wTTZyVnBhMWFfempuNDdzaVNuX21EZHJjNTZzUUl6c2Q5YmVZSHRoQWNTQ2lBSlZDQXZDUWU2bEdtRHJhakFYOVhLLWJySXRoTVNGckZwMzRIRDZrbDgzMXBhVHBPU0p2YlJMYUtDVHhEXzlNM0dGdXVDeWNaY05PU0Q5NG5RTmk2SENtb21GOWlfLVhTZ19nZExfamozLUtn?oc=5",
+"date": "Fri, 04 Dec 2026 20:30:18 GMT"
 }
 ]
 },
 "Tunisia": {
-"score": 50,
-"tone": 0.04,
+"score": 51,
+"tone": 0.2,
 "volume": 3,
 "label": "neutral",
 "headlines": [
@@ -1123,25 +1123,19 @@
 "date": "Tue, 24 Nov 2026 08:00:00 GMT"
 },
 {
-"title": "Tunisia vs. Russia (4 Dec, 2026) Live Score",
-"domain": "africa.espn.com",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yZ0xXZVBydW1pVWhaS1MtZ1hKNDhfUW9JbTd3MkpHOGtJZWVQSXZrVjNqS09VMERJM1czYklHNVJFMXpWbnBRTzdLSjlUQUxnaDVvTmJnRENuQjBGUkhQVzFXT2NOV2xLTDRrNkRqbFNzNjFSa0lFaFg4cUc?oc=5",
-"date": "Fri, 04 Dec 2026 04:09:05 GMT"
+"title": "Across Africa: Tunisian photographer's family focus",
+"domain": "www.france24.com",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXc1bWpsSVdNQVlLWjRLcEVIbG9wUEVJZXZ4M2E0OEkxU0ZLa2drejlsVVRFZGpnS19UT0tUQ1RrZWk3TEhkb2FWdlk2d1BDSGFPSWprc0NYd2xDVjRhSWxwbUx1Z0tjeGxDRWZic2lFVnVKMW5icnMzNWNkVDFTWm1RaGxUdHM?oc=5",
+"date": "Thu, 26 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Turkey": {
-"score": 55,
-"tone": 1.04,
+"score": 56,
+"tone": 1.29,
 "volume": 3,
 "label": "positive",
 "headlines": [
-{
-"title": "Three-Score First Half Powers Hornets Football to Turkey Day Classic Victory Over Tuskegee",
-"domain": "bamastatesports.com",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQczhIQUV2MkNLT0RRNmh3XzVWMVBUYlh1TkNEejk4c3pobERkbnBmLTRpeWIyWS1VeWhSaC1lcEJqTFR5ekdIWkhXQU8tSjFQVjFlUHVJaWpRTzZYMWlNQVpOYWJ4dXM1dFNKWUJodGQzVWZESFJ3QzVIdEtPNDJvSXgtbWYxeU8yT0VMdUtEVEFlN1RnajVJT0lSelF6TzNhZmdOZlo4Y1JDMGZDNEM1N1oxWUJENklRZFRaOVZuT0Y4d003MzN0TlRaSDFvX1lwdlRGTTBn?oc=5",
-"date": "Fri, 27 Nov 2026 06:22:33 GMT"
-},
 {
 "title": "Qatar's beIN Sports submits highest bid for Turkey soccer broadcast rights",
 "domain": "www.reuters.com",
@@ -1153,12 +1147,18 @@
 "domain": "sports.yahoo.com",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNk1BV1BscnZjaFA2SWY4aTh0bkNZX0h2WTdodE9UMklRbzdadFp0b2RUc0llZElYZ3BHbThWZVVaQnRBMGdBbUF1YVVTY0NsN0QyZEw5UzczMm5vTi1UbDdYMWZZV3k3cVpIUWNrd293bVNTN3hlZUVNQWZTUjJJR0hraTBLVFp5VjIwT25vaUd5Zw?oc=5",
 "date": "Wed, 25 Nov 2026 08:00:00 GMT"
+},
+{
+"title": "Turkey Day football game between Webster Groves and Kirkwood canceled following snowstorm",
+"domain": "www.ksdk.com",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONEo0RnNieGMwNkxsSHFNUGpRNFU4ZnZURWQ0b0dmdTN0UjN1Z0pKTE9jV2xTTmx5X1J3YUR3V3pxNkduSU9Hc0RnbC02bXFJY3dndWJLR1pqT3lmNzFzNWE0YktJallGc0RORm90ZDdkT1dhc3N5SzVOTjNnOGpqMGJUa3pHT0NqdFV6aW5ZYjE4OHB4b0FOTGRUSkpnREtOakhJYTlid3ZGZVZTMF9kbllvV05XVThwWFpJTUN2MU9EQ0hPOURtbUZXNmNDZTlTQXRHLTM3Ym9zMXhIZ1EwMm04S2d6OS1TS1Q4?oc=5",
+"date": "Thu, 26 Nov 2026 14:07:45 GMT"
 }
 ]
 },
 "United States": {
-"score": 63,
-"tone": 2.54,
+"score": 65,
+"tone": 3.04,
 "volume": 3,
 "label": "buoyant",
 "headlines": [
@@ -1166,7 +1166,7 @@
 "title": "USWNT vs. El Salvador: Match Recap & Highlights | 2026 Concacaf W Championship Quarterfinal",
 "domain": "ussoccer.com",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0RQS3d4Tk1UcHdjOTZ1YmVQZDk4ZUthU3A2VXE4Q2JFWDNNMVk2VWktNWVFcXZ2V0MxNE50SzJGSnI0eC1MV2FwcW9FbTU2eERtS0FuU2tfYVFjSEE3SzFzMmN2TWtqWkxMeHBOTzExYWZDS2xhOVd6dGlabGRSVU1rZHNNMWR5RXdLUEk1SmwzQXZOdWV6enM4WVV1U01JcThhZmxCZw?oc=5",
-"date": "Sat, 28 Nov 2026 06:06:17 GMT"
+"date": "Fri, 27 Nov 2026 08:00:00 GMT"
 },
 {
 "title": "Emma Gregorski Invited To U.S. Soccer Talent ID Center",
@@ -1175,24 +1175,24 @@
 "date": "Tue, 01 Dec 2026 17:15:27 GMT"
 },
 {
-"title": "Would any USMNT players really make Man United better if they followed Poch?",
-"domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGt1R09PMXluT2pKTEhxZ3FtXzhzLVgxSnZxdFRLTUFONnpZTmtXZW52X3oyM1NGdTVxYXdJSENES09tMmctaDAxekNZVzVZVG5aWVlMeGs4QmVRRF81dF9xT0xSUnQtdkdMdkZ0YVRfNjlOOEhzWV9TZlZhZENvQ2doTjkxTXFCYkY2cmQ5WkY5R1FiWE1PY0VoVDhKY2U2Vm1zN1hFZUMzZ2ZndXc?oc=5",
-"date": "Fri, 27 Nov 2026 09:00:00 GMT"
+"title": "United States announced as 2031 Women’s World Cup co-host",
+"domain": "nypost.com",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEhuQUF4NE1ma3VVN0Jwd3dNbDN0UnNYYlR1VDZKVFByaGdDT3AxY0ZoNTA5YW5pLU4wZUZYTEFTMVBhVWs5WldxX1lqQWF3UFE1YVVucXhJX0p4emtkak1tS0N3ZzVMUmMzd05vcVQ5ZWd1V0hEYW1xY1pPZkxBZlE4VDVMa0Iz?oc=5",
+"date": "Mon, 23 Nov 2026 08:00:00 GMT"
 }
 ]
 },
 "Uruguay": {
-"score": 56,
-"tone": 1.28,
+"score": 54,
+"tone": 0.88,
 "volume": 3,
 "label": "positive",
 "headlines": [
 {
-"title": "Uruguay - Soccer, Rugby, Athletics",
-"domain": "www.britannica.com",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlTV9xcHN3NWg3OHVRYklkN0NzaVRhS0ZCdWhuMjFSeFp4dm80cG9Fc0VhZTAwVHQ3NzZwM2Z2a2U1UFNQT3BSMUg4YU9STnJMOXg3WDVUeDl5QlFYWklyMWJ6ZFZnS28tNDc1b3pSNA?oc=5",
-"date": "Sat, 21 Nov 2026 08:00:00 GMT"
+"title": "Croatia 2-2 Uruguay (Nov 30, 2026) Final Score",
+"domain": "www.espn.com",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcVdXRTJ6MC1Oa0hIRmJUMW5Zb3ZEYW9VSFllMXNyWGJBZ1BOeWVZNWJfSlBXcFlQa2NKMXhqb2FJWEZBVExWU3hkOTJkTnVCaVFaU1dPZGVyQU92ZWtLck0wNnRHVUsydFVsZ0prTXZGeUpvV3UwX3o3VWhtQ2hlUklR?oc=5",
+"date": "Mon, 30 Nov 2026 08:00:00 GMT"
 },
 {
 "title": "Uruguay back to the FIBA Basketball World Cup after 40 years",
@@ -1201,16 +1201,16 @@
 "date": "Mon, 30 Nov 2026 02:41:08 GMT"
 },
 {
-"title": "Bolivia 0-5 Uruguay (Nov 30, 2026) Final Score",
-"domain": "www.espn.com",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11bEtiNTltX0cxZzZRdmU0Y19FTlVVT0RTZ0hLUl9VMmVncXBtZzlvb0Y5RFVBQk90NWxJbTBtYzRMT1RGczF2aDlBSjlXSXY5amRHYUZUX1UwQThGVExiazVJVmVWNGFlNmxZSXE2OXBKb18yMDln?oc=5",
-"date": "Sun, 29 Nov 2026 12:55:44 GMT"
+"title": "Fernando Muslera Retired Where He Began, a Libertadores Finalist and a Uruguay Legend",
+"domain": "sports.yahoo.com",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUFXdlJneDZaWWJsN2g0bkwwQWRJSERGRkV4bHVCMFlfYk0zb1g2TXZ1eEhYRmppQjU0OC1CWXYtWlU0RzdzRW1XWXdySG9rNXhrLVBxaTdCLVprcXA2VE85QVRmVk90bGYtTXBzdndGOFdORDh6X0JqRDdlbW5VaU1sNTRyRk1kcHpycG45TzJKcVlNejJr?oc=5",
+"date": "Mon, 30 Nov 2026 14:25:14 GMT"
 }
 ]
 },
 "Uzbekistan": {
-"score": 54,
-"tone": 0.77,
+"score": 58,
+"tone": 1.58,
 "volume": 3,
 "label": "positive",
 "headlines": [
@@ -1221,16 +1221,16 @@
 "date": "Wed, 02 Dec 2026 03:42:32 GMT"
 },
 {
-"title": "Soccer | Uzbekistan vs. Papua New Guinea",
+"title": "Soccer | South Africa vs. Uzbekistan",
 "domain": "www.dazn.com",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmxPNV9TcmxWYWJfUGFxZzh4b1hlUndoYjl4NkFpLTZOVjNRaERnY25Rb2VTTmMzd05RUWdwOHNpa20xa1czYmJMaUVoYVVYYTQ1X3FGMk9HTDVSUFlIZVNQSzVHSThBVFFLLWVEQXJmdHd2WE45VngzVGp6MVJSX3BqQ0pKdlh5MXRlYUNpR2hxWVVxRVJVMzJRV0JMeEE?oc=5",
-"date": "Thu, 26 Nov 2026 10:17:30 GMT"
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEE2Y3RZcWgtcU0xZ1JPOTVKbk5IQkZmYkc0Q0d3dUVCdVJDelVCNFVZSUtZcXJWTHBCWWxMWUpUc2dUSEF4ZEN1R19MSW44SnR4VkRqQ3FPZFJwdGEweTdYcHh1OTVhUGstSExOSWxaaVlOcDlHUWxXMWY4WFlTNjNuTEtzZ2hvdkhteE1KdTZMam40NmpCdFZBWFk0VHM?oc=5",
+"date": "Thu, 26 Nov 2026 10:13:06 GMT"
 },
 {
-"title": "Spain face Uzbekistan in U-17 World Cup round of 32 as Mexico meet Argentina",
-"domain": "m.dongqiudi.com",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NUlZIMzZTOEs4R2YtV2xxNUlFS0pRaHRBQ0hkbWZPVnp4V1RoT184ZGpUMHZFckhFZUhKQm5qMFBHWXBydk0wVG5saWFsVjQ?oc=5",
-"date": "Fri, 27 Nov 2026 23:17:00 GMT"
+"title": "Spirited Papua New Guinea fall to late Uzbekistan rally",
+"domain": "www.oceaniafootball.com",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXBkLUtqUEI0RVdMRFpuemFzd1FyNm91MU5MZV9kd1ppczh2M3BiODFpQjFNbk5uanRLaVBwZ2tZN0tKZEFhQlJMaFRMbVVyNWFTcjIzWXFVaWdxaFE0Rjh1SmotUEpJMHYzSERSQjJQLU9IX1g4bFBIQ3VjUnE1SXI2ekNBODZjMXN4Y3hpRUhFQQ?oc=5",
+"date": "Sat, 28 Nov 2026 18:52:34 GMT"
 }
 ]
 }
